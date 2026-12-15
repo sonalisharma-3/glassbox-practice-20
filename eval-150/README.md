@@ -40,3 +40,5 @@ Drawn from the 300 tasks in sonalisharma-3/mimic-cua-workflows (`tasks.json`, `k
 | REASONING | LACTATE-REPEAT | 3 |
 | REASONING | PNA-ABX | 2 |
 | REASONING | TREND3 | 3 |
+
+**SUPERSEDED (2026-12-15):** this eval set has no checkpoints. The evaluation set is now glassbox-v7/private/eval-150 (150 tasks with 1-4 checkpoints from sonalisharma-3/tasks).
