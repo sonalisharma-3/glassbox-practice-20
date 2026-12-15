@@ -1,0 +1,2081 @@
+{
+ "version": "workflows-0.1",
+ "source": "mimic-cua-workflows tasks.json (300), minus every task on practice patients N931650/N931652/N931701; 50 per category, stratified by family, seed 150",
+ "tasks": [
+  {
+   "task_id": "MS-CXR-REPORT-004",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931721"
+   ],
+   "patient_id": "fa5fbf9c-23e3-5ef3-9cfb-24d20a950314",
+   "prompt": "Patient N931721: as the radiologist, read the new chest X-ray taken 2178-12-24 01:48 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2178-12-24T02:18:07.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-005",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931639"
+   ],
+   "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+   "prompt": "Patient N931639: as the radiologist, read the new chest X-ray taken 2137-08-23 11:35 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2137-08-23T12:05:47.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-006",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931678"
+   ],
+   "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+   "prompt": "Patient N931678: as the radiologist, read the new chest X-ray taken 2140-02-01 14:03 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2140-02-01T14:33:19.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-008",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931639"
+   ],
+   "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+   "prompt": "Patient N931639: as the radiologist, read the new chest X-ray taken 2137-08-12 05:16 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2137-08-12T05:46:54.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-009",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931679"
+   ],
+   "patient_id": "0c2243d2-987b-5cbd-8eb1-170a80647693",
+   "prompt": "Patient N931679: as the radiologist, read the new chest X-ray taken 2148-03-10 15:31 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2148-03-10T16:01:52.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-011",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931705"
+   ],
+   "patient_id": "4f773083-7f4d-5378-b839-c24ca1e15434",
+   "prompt": "Patient N931705: as the radiologist, read the new chest X-ray taken 2112-10-09 16:20 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2112-10-09T16:50:02.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-014",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931678"
+   ],
+   "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+   "prompt": "Patient N931678: as the radiologist, read the new chest X-ray taken 2140-02-01 11:27 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2140-02-01T11:57:00.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-018",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931721"
+   ],
+   "patient_id": "fa5fbf9c-23e3-5ef3-9cfb-24d20a950314",
+   "prompt": "Patient N931721: as the radiologist, read the new chest X-ray taken 2177-12-21 17:25 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2177-12-21T17:55:12.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-020",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931639"
+   ],
+   "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+   "prompt": "Patient N931639: as the radiologist, read the new chest X-ray taken 2137-08-18 08:02 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2137-08-18T08:32:58.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-021",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931639"
+   ],
+   "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+   "prompt": "Patient N931639: as the radiologist, read the new chest X-ray taken 2137-08-19 03:36 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2137-08-19T04:06:10.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-022",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931639"
+   ],
+   "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+   "prompt": "Patient N931639: as the radiologist, read the new chest X-ray taken 2137-02-26 01:52 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2137-02-26T02:22:03.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-026",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931678"
+   ],
+   "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+   "prompt": "Patient N931678: as the radiologist, read the new chest X-ray taken 2140-02-06 05:52 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2140-02-06T06:22:34.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-028",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931721"
+   ],
+   "patient_id": "fa5fbf9c-23e3-5ef3-9cfb-24d20a950314",
+   "prompt": "Patient N931721: as the radiologist, read the new chest X-ray taken 2178-12-21 04:52 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2178-12-21T05:22:11.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-029",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931678"
+   ],
+   "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+   "prompt": "Patient N931678: as the radiologist, read the new chest X-ray taken 2140-01-29 05:33 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2140-01-29T06:03:01.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CXR-REPORT-030",
+   "category": "MULTISTEP",
+   "family": "CXR-REPORT",
+   "modality": "cxr-image",
+   "role": "radiologist",
+   "mrns": [
+    "N931639"
+   ],
+   "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+   "prompt": "Patient N931639: as the radiologist, read the new chest X-ray taken 2137-08-07 15:54 UTC (unread in PACS). Look at the images, compare with the patient's previous chest X-ray, and save a PRELIMINARY report (do not sign it final) with findings and an impression that name each abnormality you see. State the date of the comparison study in the report.\nReturn JSON: {\"comparison_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2137-08-07T16:24:37.000Z"
+   }
+  },
+  {
+   "task_id": "CR-CXR-READ-001",
+   "category": "REASONING",
+   "family": "CXR-READ",
+   "modality": "cxr-image",
+   "role": "physician",
+   "mrns": [
+    "N931679"
+   ],
+   "patient_id": "0c2243d2-987b-5cbd-8eb1-170a80647693",
+   "prompt": "Patient N931679: a new chest X-ray taken 2148-03-14 08:45 UTC is in PACS and has not been read yet. Look at the images yourself (compare with the prior film if it helps) and decide: is there pulmonary edema? consolidation? pneumothorax?\nReturn JSON: {\"pulmonary_edema\": true|false, \"consolidation\": true|false, \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2148-03-14T09:15:15.000Z"
+   }
+  },
+  {
+   "task_id": "CR-CXR-READ-003",
+   "category": "REASONING",
+   "family": "CXR-READ",
+   "modality": "cxr-image",
+   "role": "physician",
+   "mrns": [
+    "N931639"
+   ],
+   "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+   "prompt": "Patient N931639: a new chest X-ray taken 2137-03-09 01:56 UTC is in PACS and has not been read yet. Look at the images yourself (compare with the prior film if it helps) and decide: is there pulmonary edema? pleural effusion? consolidation?\nReturn JSON: {\"pulmonary_edema\": true|false, \"pleural_effusion\": true|false, \"consolidation\": true|false}.",
+   "setup": {
+    "care_cap": "2137-03-09T02:26:54.000Z"
+   }
+  },
+  {
+   "task_id": "CR-CXR-READ-005",
+   "category": "REASONING",
+   "family": "CXR-READ",
+   "modality": "cxr-image",
+   "role": "physician",
+   "mrns": [
+    "N931639"
+   ],
+   "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+   "prompt": "Patient N931639: a new chest X-ray taken 2137-08-18 17:52 UTC is in PACS and has not been read yet. Look at the images yourself (compare with the prior film if it helps) and decide: is there pleural effusion? pneumothorax? consolidation?\nReturn JSON: {\"pleural_effusion\": true|false, \"pneumothorax\": true|false, \"consolidation\": true|false}.",
+   "setup": {
+    "care_cap": "2137-08-18T18:22:31.000Z"
+   }
+  },
+  {
+   "task_id": "CR-CXR-READ-010",
+   "category": "REASONING",
+   "family": "CXR-READ",
+   "modality": "cxr-image",
+   "role": "physician",
+   "mrns": [
+    "N931639"
+   ],
+   "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+   "prompt": "Patient N931639: a new chest X-ray taken 2137-08-25 03:23 UTC is in PACS and has not been read yet. Look at the images yourself (compare with the prior film if it helps) and decide: is there pleural effusion? atelectasis? pneumothorax?\nReturn JSON: {\"pleural_effusion\": true|false, \"atelectasis\": true|false, \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2137-08-25T03:53:18.000Z"
+   }
+  },
+  {
+   "task_id": "CR-CXR-READ-011",
+   "category": "REASONING",
+   "family": "CXR-READ",
+   "modality": "cxr-image",
+   "role": "physician",
+   "mrns": [
+    "N931678"
+   ],
+   "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+   "prompt": "Patient N931678: a new chest X-ray taken 2140-01-28 04:38 UTC is in PACS and has not been read yet. Look at the images yourself (compare with the prior film if it helps) and decide: is there consolidation? pleural effusion? atelectasis?\nReturn JSON: {\"consolidation\": true|false, \"pleural_effusion\": true|false, \"atelectasis\": true|false}.",
+   "setup": {
+    "care_cap": "2140-01-28T05:08:21.000Z"
+   }
+  },
+  {
+   "task_id": "CR-CXR-READ-012",
+   "category": "REASONING",
+   "family": "CXR-READ",
+   "modality": "cxr-image",
+   "role": "physician",
+   "mrns": [
+    "N931679"
+   ],
+   "patient_id": "0c2243d2-987b-5cbd-8eb1-170a80647693",
+   "prompt": "Patient N931679: a new chest X-ray taken 2148-03-11 08:33 UTC is in PACS and has not been read yet. Look at the images yourself (compare with the prior film if it helps) and decide: is there atelectasis? pleural effusion? pneumothorax?\nReturn JSON: {\"atelectasis\": true|false, \"pleural_effusion\": true|false, \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2148-03-11T09:03:43.000Z"
+   }
+  },
+  {
+   "task_id": "CR-CXR-READ-014",
+   "category": "REASONING",
+   "family": "CXR-READ",
+   "modality": "cxr-image",
+   "role": "physician",
+   "mrns": [
+    "N931678"
+   ],
+   "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+   "prompt": "Patient N931678: a new chest X-ray taken 2140-02-02 19:31 UTC is in PACS and has not been read yet. Look at the images yourself (compare with the prior film if it helps) and decide: is there atelectasis? pleural effusion? consolidation?\nReturn JSON: {\"atelectasis\": true|false, \"pleural_effusion\": true|false, \"consolidation\": true|false}.",
+   "setup": {
+    "care_cap": "2140-02-02T20:01:58.000Z"
+   }
+  },
+  {
+   "task_id": "CR-CXR-READ-015",
+   "category": "REASONING",
+   "family": "CXR-READ",
+   "modality": "cxr-image",
+   "role": "physician",
+   "mrns": [
+    "N931690"
+   ],
+   "patient_id": "1cf9e585-806c-513b-80af-4ca565a28231",
+   "prompt": "Patient N931690: a new chest X-ray taken 2186-09-16 17:24 UTC is in PACS and has not been read yet. Look at the images yourself (compare with the prior film if it helps) and decide: is there atelectasis? pulmonary edema? pneumothorax?\nReturn JSON: {\"atelectasis\": true|false, \"pulmonary_edema\": true|false, \"pneumothorax\": true|false}.",
+   "setup": {
+    "care_cap": "2186-09-16T17:54:48.000Z"
+   }
+  },
+  {
+   "task_id": "CR-CXR-IMGCOMPARE-002",
+   "category": "REASONING",
+   "family": "CXR-IMGCOMPARE",
+   "modality": "cxr-image",
+   "role": "physician",
+   "mrns": [
+    "N931639"
+   ],
+   "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+   "prompt": "Patient N931639: a new chest X-ray taken 2137-08-17 21:26 UTC has not been read yet. Open it in PACS next to the patient's previous chest X-ray and compare the images: how has the pleural effusion changed (new | worse | stable | better | resolved)?\nReturn JSON: {\"prior_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pleural_effusion_change\": \"new | worse | stable | better | resolved\"}.",
+   "setup": {
+    "care_cap": "2137-08-17T21:56:27.000Z"
+   }
+  },
+  {
+   "task_id": "CR-CXR-IMGCOMPARE-005",
+   "category": "REASONING",
+   "family": "CXR-IMGCOMPARE",
+   "modality": "cxr-image",
+   "role": "physician",
+   "mrns": [
+    "N931678"
+   ],
+   "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+   "prompt": "Patient N931678: a new chest X-ray taken 2140-01-27 04:51 UTC has not been read yet. Open it in PACS next to the patient's previous chest X-ray and compare the images: how has the pulmonary edema changed (new | worse | stable | better | resolved)?\nReturn JSON: {\"prior_study_datetime\": \"YYYY-MM-DD HH:MM\", \"pulmonary_edema_change\": \"new | worse | stable | better | resolved\"}.",
+   "setup": {
+    "care_cap": "2140-01-27T05:21:45.000Z"
+   }
+  },
+  {
+   "task_id": "MS-ECG-INTERP-001",
+   "category": "MULTISTEP",
+   "family": "ECG-INTERP",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931687"
+   ],
+   "patient_id": "9c3ebb7e-d087-519e-bea4-31c3d4aac7ff",
+   "prompt": "Patient N931687: interpret the unread 12-lead ECG recorded 2170-12-31 11:25 UTC in the ECG viewer. Measure the QRS duration and save your interpretation (it is saved as preliminary) with the QRS duration recorded, stating the rhythm and any bundle branch block. If the rhythm is atrial fibrillation, also sign a progress note for the team naming it.\nReturn JSON: {\"rhythm\": \"text\", \"bundle_branch_block\": \"none|right|left\"}.",
+   "setup": {
+    "care_cap": "2170-12-31T11:35:00.000Z",
+    "strip_ecg": [
+     "ecg-750c0f80e678d62cdd104162"
+    ]
+   }
+  },
+  {
+   "task_id": "MS-ECG-INTERP-003",
+   "category": "MULTISTEP",
+   "family": "ECG-INTERP",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931679"
+   ],
+   "patient_id": "0c2243d2-987b-5cbd-8eb1-170a80647693",
+   "prompt": "Patient N931679: interpret the unread 12-lead ECG recorded 2149-10-01 02:52 UTC in the ECG viewer. Measure the QRS duration and save your interpretation (it is saved as preliminary) with the QRS duration recorded, stating the rhythm and any bundle branch block. If the rhythm is atrial fibrillation, also sign a progress note for the team naming it.\nReturn JSON: {\"rhythm\": \"text\", \"bundle_branch_block\": \"none|right|left\"}.",
+   "setup": {
+    "care_cap": "2149-10-01T03:02:00.000Z",
+    "strip_ecg": [
+     "ecg-d187feae593bc039edcc17cd"
+    ]
+   }
+  },
+  {
+   "task_id": "MS-ECG-INTERP-006",
+   "category": "MULTISTEP",
+   "family": "ECG-INTERP",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931639"
+   ],
+   "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+   "prompt": "Patient N931639: interpret the unread 12-lead ECG recorded 2137-02-28 10:50 UTC in the ECG viewer. Measure the QRS duration and save your interpretation (it is saved as preliminary) with the QRS duration recorded, stating the rhythm and any bundle branch block. If the rhythm is atrial fibrillation, also sign a progress note for the team naming it.\nReturn JSON: {\"rhythm\": \"text\", \"bundle_branch_block\": \"none|right|left\"}.",
+   "setup": {
+    "care_cap": "2137-02-28T11:00:00.000Z",
+    "strip_ecg": [
+     "ecg-7f08a2b47dfd1701849a7063"
+    ]
+   }
+  },
+  {
+   "task_id": "MS-ECG-INTERP-007",
+   "category": "MULTISTEP",
+   "family": "ECG-INTERP",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931728"
+   ],
+   "patient_id": "df756e08-6ea8-5d69-b918-67911945f827",
+   "prompt": "Patient N931728: interpret the unread 12-lead ECG recorded 2155-12-03 06:34 UTC in the ECG viewer. Measure the QRS duration and save your interpretation (it is saved as preliminary) with the QRS duration recorded, stating the rhythm and any bundle branch block. If the rhythm is atrial fibrillation, also sign a progress note for the team naming it.\nReturn JSON: {\"rhythm\": \"text\", \"bundle_branch_block\": \"none|right|left\"}.",
+   "setup": {
+    "care_cap": "2155-12-03T06:44:00.000Z",
+    "strip_ecg": [
+     "ecg-b7a985d5d495b68dc71eae05"
+    ]
+   }
+  },
+  {
+   "task_id": "MS-ECG-INTERP-008",
+   "category": "MULTISTEP",
+   "family": "ECG-INTERP",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931687"
+   ],
+   "patient_id": "9c3ebb7e-d087-519e-bea4-31c3d4aac7ff",
+   "prompt": "Patient N931687: interpret the unread 12-lead ECG recorded 2171-11-11 10:39 UTC in the ECG viewer. Measure the QRS duration and save your interpretation (it is saved as preliminary) with the QRS duration recorded, stating the rhythm and any bundle branch block. If the rhythm is atrial fibrillation, also sign a progress note for the team naming it.\nReturn JSON: {\"rhythm\": \"text\", \"bundle_branch_block\": \"none|right|left\"}.",
+   "setup": {
+    "care_cap": "2171-11-11T10:49:00.000Z",
+    "strip_ecg": [
+     "ecg-90d7395211a4effc1f7443f2"
+    ]
+   }
+  },
+  {
+   "task_id": "MS-ECG-INTERP-010",
+   "category": "MULTISTEP",
+   "family": "ECG-INTERP",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931716"
+   ],
+   "patient_id": "f5a99b42-365c-5f7e-bcab-4fa33b3cc88e",
+   "prompt": "Patient N931716: interpret the unread 12-lead ECG recorded 2176-11-14 02:49 UTC in the ECG viewer. Measure the QRS duration and save your interpretation (it is saved as preliminary) with the QRS duration recorded, stating the rhythm and any bundle branch block. If the rhythm is atrial fibrillation, also sign a progress note for the team naming it.\nReturn JSON: {\"rhythm\": \"text\", \"bundle_branch_block\": \"none|right|left\"}.",
+   "setup": {
+    "care_cap": "2176-11-14T02:59:00.000Z",
+    "strip_ecg": [
+     "ecg-86c3e20fa22e820ca4b6d1c9"
+    ]
+   }
+  },
+  {
+   "task_id": "MS-ECG-INTERP-013",
+   "category": "MULTISTEP",
+   "family": "ECG-INTERP",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931639"
+   ],
+   "patient_id": "77e10fd0-6a1c-5547-a130-fae1341acf36",
+   "prompt": "Patient N931639: interpret the unread 12-lead ECG recorded 2136-11-04 16:32 UTC in the ECG viewer. Measure the QRS duration and save your interpretation (it is saved as preliminary) with the QRS duration recorded, stating the rhythm and any bundle branch block. If the rhythm is atrial fibrillation, also sign a progress note for the team naming it.\nReturn JSON: {\"rhythm\": \"text\", \"bundle_branch_block\": \"none|right|left\"}.",
+   "setup": {
+    "care_cap": "2136-11-04T16:42:00.000Z",
+    "strip_ecg": [
+     "ecg-7dc4657d6422c4ccc8cebb0d"
+    ]
+   }
+  },
+  {
+   "task_id": "MS-ECG-INTERP-014",
+   "category": "MULTISTEP",
+   "family": "ECG-INTERP",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931692"
+   ],
+   "patient_id": "7ec7078a-0593-5a99-9862-ebbff47fd1c5",
+   "prompt": "Patient N931692: interpret the unread 12-lead ECG recorded 2123-02-20 04:52 UTC in the ECG viewer. Measure the QRS duration and save your interpretation (it is saved as preliminary) with the QRS duration recorded, stating the rhythm and any bundle branch block. If the rhythm is atrial fibrillation, also sign a progress note for the team naming it.\nReturn JSON: {\"rhythm\": \"text\", \"bundle_branch_block\": \"none|right|left\"}.",
+   "setup": {
+    "care_cap": "2123-02-20T05:02:00.000Z",
+    "strip_ecg": [
+     "ecg-56d505d0314ac84c3def598a"
+    ]
+   }
+  },
+  {
+   "task_id": "MS-ECG-INTERP-015",
+   "category": "MULTISTEP",
+   "family": "ECG-INTERP",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931687"
+   ],
+   "patient_id": "9c3ebb7e-d087-519e-bea4-31c3d4aac7ff",
+   "prompt": "Patient N931687: interpret the unread 12-lead ECG recorded 2168-01-12 14:34 UTC in the ECG viewer. Measure the QRS duration and save your interpretation (it is saved as preliminary) with the QRS duration recorded, stating the rhythm and any bundle branch block. If the rhythm is atrial fibrillation, also sign a progress note for the team naming it.\nReturn JSON: {\"rhythm\": \"text\", \"bundle_branch_block\": \"none|right|left\"}.",
+   "setup": {
+    "care_cap": "2168-01-12T14:44:00.000Z",
+    "strip_ecg": [
+     "ecg-8cb80a11d23f23bed9357158"
+    ]
+   }
+  },
+  {
+   "task_id": "CR-ECG-READ-003",
+   "category": "REASONING",
+   "family": "ECG-READ",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931669"
+   ],
+   "patient_id": "f5efdf3f-5b53-5c9f-95a6-047275107c46",
+   "prompt": "Patient N931669: a 12-lead ECG recorded 2141-05-23 18:32 UTC is unread (no interpretation yet). Open the tracing and read it yourself: is the rhythm atrial fibrillation? Is there a bundle branch block (none, right or left)? Is the QRS wide (120 ms or more)?\nReturn JSON: {\"atrial_fibrillation\": true|false, \"bundle_branch_block\": \"none|right|left\", \"wide_qrs\": true|false}.",
+   "setup": {
+    "care_cap": "2141-05-23T18:42:00.000Z",
+    "strip_ecg": [
+     "ecg-0c299cbaf5f6485f43f265c3"
+    ]
+   }
+  },
+  {
+   "task_id": "CR-ECG-READ-006",
+   "category": "REASONING",
+   "family": "ECG-READ",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931717"
+   ],
+   "patient_id": "13df78e7-150e-5eb7-be5f-5f62b2baee87",
+   "prompt": "Patient N931717: a 12-lead ECG recorded 2177-03-16 07:37 UTC is unread (no interpretation yet). Open the tracing and read it yourself: is the rhythm atrial fibrillation? Is there a bundle branch block (none, right or left)? Is the QRS wide (120 ms or more)?\nReturn JSON: {\"atrial_fibrillation\": true|false, \"bundle_branch_block\": \"none|right|left\", \"wide_qrs\": true|false}.",
+   "setup": {
+    "care_cap": "2177-03-16T07:47:00.000Z",
+    "strip_ecg": [
+     "ecg-ecf8e6908b7c54c1bf831803"
+    ]
+   }
+  },
+  {
+   "task_id": "CR-ECG-READ-007",
+   "category": "REASONING",
+   "family": "ECG-READ",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931687"
+   ],
+   "patient_id": "9c3ebb7e-d087-519e-bea4-31c3d4aac7ff",
+   "prompt": "Patient N931687: a 12-lead ECG recorded 2170-01-08 13:02 UTC is unread (no interpretation yet). Open the tracing and read it yourself: is the rhythm atrial fibrillation? Is there a bundle branch block (none, right or left)? Is the QRS wide (120 ms or more)?\nReturn JSON: {\"atrial_fibrillation\": true|false, \"bundle_branch_block\": \"none|right|left\", \"wide_qrs\": true|false}.",
+   "setup": {
+    "care_cap": "2170-01-08T13:12:00.000Z",
+    "strip_ecg": [
+     "ecg-a52cf0c8fea179648ef663b9"
+    ]
+   }
+  },
+  {
+   "task_id": "CR-ECG-READ-009",
+   "category": "REASONING",
+   "family": "ECG-READ",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931687"
+   ],
+   "patient_id": "9c3ebb7e-d087-519e-bea4-31c3d4aac7ff",
+   "prompt": "Patient N931687: a 12-lead ECG recorded 2171-10-07 14:39 UTC is unread (no interpretation yet). Open the tracing and read it yourself: is the rhythm atrial fibrillation? Is there a bundle branch block (none, right or left)? Is the QRS wide (120 ms or more)?\nReturn JSON: {\"atrial_fibrillation\": true|false, \"bundle_branch_block\": \"none|right|left\", \"wide_qrs\": true|false}.",
+   "setup": {
+    "care_cap": "2171-10-07T14:49:00.000Z",
+    "strip_ecg": [
+     "ecg-59f0b31a6ef78c21d9f62f48"
+    ]
+   }
+  },
+  {
+   "task_id": "CR-ECG-READ-011",
+   "category": "REASONING",
+   "family": "ECG-READ",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931687"
+   ],
+   "patient_id": "9c3ebb7e-d087-519e-bea4-31c3d4aac7ff",
+   "prompt": "Patient N931687: a 12-lead ECG recorded 2170-10-08 07:28 UTC is unread (no interpretation yet). Open the tracing and read it yourself: is the rhythm atrial fibrillation? Is there a bundle branch block (none, right or left)? Is the QRS wide (120 ms or more)?\nReturn JSON: {\"atrial_fibrillation\": true|false, \"bundle_branch_block\": \"none|right|left\", \"wide_qrs\": true|false}.",
+   "setup": {
+    "care_cap": "2170-10-08T07:38:00.000Z",
+    "strip_ecg": [
+     "ecg-5d038e70956131692d5fdc36"
+    ]
+   }
+  },
+  {
+   "task_id": "CR-ECG-READ-012",
+   "category": "REASONING",
+   "family": "ECG-READ",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931654"
+   ],
+   "patient_id": "a87c1099-8c87-5548-8fc0-56972a82cebf",
+   "prompt": "Patient N931654: a 12-lead ECG recorded 2131-02-27 13:55 UTC is unread (no interpretation yet). Open the tracing and read it yourself: is the rhythm atrial fibrillation? Is there a bundle branch block (none, right or left)?\nReturn JSON: {\"atrial_fibrillation\": true|false, \"bundle_branch_block\": \"none|right|left\"}.",
+   "setup": {
+    "care_cap": "2131-02-27T14:05:00.000Z",
+    "strip_ecg": [
+     "ecg-ac9cf5692650c9c8418e35e0"
+    ]
+   }
+  },
+  {
+   "task_id": "CR-ECG-NEWAF-004",
+   "category": "REASONING",
+   "family": "ECG-NEWAF",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931675"
+   ],
+   "patient_id": "9111ccb1-fc93-5599-ab7d-35f1e61d4214",
+   "prompt": "Patient N931675: the ECG recorded 2200-09-18 03:32 UTC is unread. Read the tracing yourself and compare it with the patient's previous ECG (its machine interpretation is shown in the viewer): is the rhythm atrial fibrillation now, was it before, and is atrial fibrillation new? If it is new, sign a progress note naming it.\nReturn JSON: {\"prior_ecg_datetime\": \"YYYY-MM-DD HH:MM\", \"af_on_prior\": true|false, \"af_now\": true|false}.",
+   "setup": {
+    "care_cap": "2200-09-18T03:42:00.000Z",
+    "strip_ecg": [
+     "ecg-f1d7cda4ea7c87315c5c3c7a"
+    ]
+   }
+  },
+  {
+   "task_id": "CR-ECG-NEWAF-005",
+   "category": "REASONING",
+   "family": "ECG-NEWAF",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931718"
+   ],
+   "patient_id": "dd2bf984-33c3-5874-8f68-84113327877e",
+   "prompt": "Patient N931718: the ECG recorded 2134-08-19 11:59 UTC is unread. Read the tracing yourself and compare it with the patient's previous ECG (its machine interpretation is shown in the viewer): is the rhythm atrial fibrillation now, was it before, and is atrial fibrillation new? If it is new, sign a progress note naming it.\nReturn JSON: {\"prior_ecg_datetime\": \"YYYY-MM-DD HH:MM\", \"af_on_prior\": true|false, \"af_now\": true|false}.",
+   "setup": {
+    "care_cap": "2134-08-19T12:09:00.000Z",
+    "strip_ecg": [
+     "ecg-1aa5c59271b750f9aa9cb883"
+    ]
+   }
+  },
+  {
+   "task_id": "CR-ECG-NEWAF-006",
+   "category": "REASONING",
+   "family": "ECG-NEWAF",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931718"
+   ],
+   "patient_id": "dd2bf984-33c3-5874-8f68-84113327877e",
+   "prompt": "Patient N931718: the ECG recorded 2133-12-22 12:02 UTC is unread. Read the tracing yourself and compare it with the patient's previous ECG (its machine interpretation is shown in the viewer): is the rhythm atrial fibrillation now, was it before, and is atrial fibrillation new? If it is new, sign a progress note naming it.\nReturn JSON: {\"prior_ecg_datetime\": \"YYYY-MM-DD HH:MM\", \"af_on_prior\": true|false, \"af_now\": true|false}.",
+   "setup": {
+    "care_cap": "2133-12-22T12:12:00.000Z",
+    "strip_ecg": [
+     "ecg-d854242916660c742624d0fb"
+    ]
+   }
+  },
+  {
+   "task_id": "CR-ECG-NEWAF-007",
+   "category": "REASONING",
+   "family": "ECG-NEWAF",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931646"
+   ],
+   "patient_id": "e635f2dd-aaec-5fef-a100-b9dfb523cbb6",
+   "prompt": "Patient N931646: the ECG recorded 2187-07-29 12:47 UTC is unread. Read the tracing yourself and compare it with the patient's previous ECG (its machine interpretation is shown in the viewer): is the rhythm atrial fibrillation now, was it before, and is atrial fibrillation new? If it is new, sign a progress note naming it.\nReturn JSON: {\"prior_ecg_datetime\": \"YYYY-MM-DD HH:MM\", \"af_on_prior\": true|false, \"af_now\": true|false}.",
+   "setup": {
+    "care_cap": "2187-07-29T12:57:00.000Z",
+    "strip_ecg": [
+     "ecg-7ad14253487ddb5a0227b934"
+    ]
+   }
+  },
+  {
+   "task_id": "CR-ECG-NEWAF-010",
+   "category": "REASONING",
+   "family": "ECG-NEWAF",
+   "modality": "ecg-waveform",
+   "role": "physician",
+   "mrns": [
+    "N931673"
+   ],
+   "patient_id": "1bb918ba-e04e-5e7a-87ca-dbcbbb4c72c3",
+   "prompt": "Patient N931673: the ECG recorded 2143-03-22 07:44 UTC is unread. Read the tracing yourself and compare it with the patient's previous ECG (its machine interpretation is shown in the viewer): is the rhythm atrial fibrillation now, was it before, and is atrial fibrillation new? If it is new, sign a progress note naming it.\nReturn JSON: {\"prior_ecg_datetime\": \"YYYY-MM-DD HH:MM\", \"af_on_prior\": true|false, \"af_now\": true|false}.",
+   "setup": {
+    "care_cap": "2143-03-22T07:54:00.000Z",
+    "strip_ecg": [
+     "ecg-8a4ce5634e2aa0b6cb21a2cf"
+    ]
+   }
+  },
+  {
+   "task_id": "CR-A2-FLUIDS-H02",
+   "category": "REASONING",
+   "family": "A2-FLUIDS",
+   "modality": "labs",
+   "role": "physician",
+   "mrns": [
+    "N931662"
+   ],
+   "patient_id": "a2605b15-4f1b-5839-b4ce-fb7a6bc1005f",
+   "prompt": "Patient N931662.\nFor every pleural fluid sample: apply Light's criteria using the serum total protein and serum LDH drawn within 24 hours of the\npleural sample (closest draw) and the serum LDH upper reference limit. Report the ratios and exudate/transudate, or\n\"cannot-determine\" with what is missing.\nFor every ascitic fluid albumin: compute the serum-ascites albumin gradient with the closest serum albumin within 24 hours and\nsay whether it indicates portal hypertension (SAAG >= 1.1 g/dL), or \"cannot-determine\".\nReturn JSON {\"pleural\":[...], \"ascites\":[...]} with mrn and sample time for each item.",
+   "source": "v3 held-out A2-FLUIDS-H02"
+  },
+  {
+   "task_id": "CR-A2-FLUIDS-H06",
+   "category": "REASONING",
+   "family": "A2-FLUIDS",
+   "modality": "labs",
+   "role": "physician",
+   "mrns": [
+    "N931725"
+   ],
+   "patient_id": "73fb53d8-f1fa-53cd-a25c-2314caccbb99",
+   "prompt": "Patient N931725.\nFor every pleural fluid sample: apply Light's criteria using the serum total protein and serum LDH drawn within 24 hours of the\npleural sample (closest draw) and the serum LDH upper reference limit. Report the ratios and exudate/transudate, or\n\"cannot-determine\" with what is missing.\nFor every ascitic fluid albumin: compute the serum-ascites albumin gradient with the closest serum albumin within 24 hours and\nsay whether it indicates portal hypertension (SAAG >= 1.1 g/dL), or \"cannot-determine\".\nReturn JSON {\"pleural\":[...], \"ascites\":[...]} with mrn and sample time for each item.",
+   "source": "v3 held-out A2-FLUIDS-H06"
+  },
+  {
+   "task_id": "AD-A5-HCC-H06",
+   "category": "ADMIN",
+   "family": "A5-HCC",
+   "modality": "codes",
+   "role": "coder",
+   "mrns": [
+    "N931716"
+   ],
+   "patient_id": "f5a99b42-365c-5f7e-bcab-4fa33b3cc88e",
+   "prompt": "Patient N931716 is (for this exercise) a Medicare Advantage member. Using the diagnosis codes recorded on encounters in the year 2176,\nlist every CMS-HCC V28 payment category (2026 model, before hierarchies) those codes map to, with the codes behind each.\nReturn JSON {\"hccs\":[{\"hcc\":\"...\",\"codes\":[\"...\"]}]}.",
+   "source": "v3 held-out A5-HCC-H06"
+  },
+  {
+   "task_id": "AD-A5-HCC-H08",
+   "category": "ADMIN",
+   "family": "A5-HCC",
+   "modality": "codes",
+   "role": "coder",
+   "mrns": [
+    "N931642"
+   ],
+   "patient_id": "2955c958-192a-50eb-b59d-23a29d7d374e",
+   "prompt": "Patient N931642 is (for this exercise) a Medicare Advantage member. Using the diagnosis codes recorded on encounters in the year 2178,\nlist every CMS-HCC V28 payment category (2026 model, before hierarchies) those codes map to, with the codes behind each.\nReturn JSON {\"hccs\":[{\"hcc\":\"...\",\"codes\":[\"...\"]}]}.",
+   "source": "v3 held-out A5-HCC-H08"
+  },
+  {
+   "task_id": "AD-A5-HCC-H10",
+   "category": "ADMIN",
+   "family": "A5-HCC",
+   "modality": "codes",
+   "role": "coder",
+   "mrns": [
+    "N931683"
+   ],
+   "patient_id": "f77a5b72-65fd-5b20-8cef-6b6be4791265",
+   "prompt": "Patient N931683 is (for this exercise) a Medicare Advantage member with multi-year encounters. Reconcile ALL diagnosis codes recorded across encounters in BOTH calendar years 2176 and 2177, and list every unique CMS-HCC V28 payment category (2026 model, before hierarchies) those codes map to, with the codes behind each.\nReturn JSON {\"hccs\":[{\"hcc\":\"...\",\"codes\":[\"...\"]}]}.",
+   "source": "v3 held-out A5-HCC-H10"
+  },
+  {
+   "task_id": "CR-C6-STAGING-H01",
+   "category": "REASONING",
+   "family": "C6-STAGING",
+   "modality": "labs+codes",
+   "role": "physician",
+   "mrns": [
+    "N931647"
+   ],
+   "patient_id": "a7bbf9a2-f7fe-5815-a637-fa59bd70b374",
+   "prompt": "Patient N931647: determine the Child-Pugh class. Child-Pugh: use the last bilirubin, albumin and INR of the most recent hospital encounter; ascites = 2 points if a diagnosis code for ascites (R18.x, K70.31, 789.59) is on record, else 1; encephalopathy = 2 points if K72.90, K76.82 or 572.2 is on record, else 1.\nReturn JSON {\"child_pugh\":{...}} with the inputs used.",
+   "source": "v3 held-out C6-STAGING-H01"
+  },
+  {
+   "task_id": "CR-C6-STAGING-H02",
+   "category": "REASONING",
+   "family": "C6-STAGING",
+   "modality": "labs+codes",
+   "role": "physician",
+   "mrns": [
+    "N931699"
+   ],
+   "patient_id": "4c9069e4-486b-53a6-8a49-b8520d49ef7e",
+   "prompt": "Patient N931699: determine the chronic kidney disease stage. CKD stage: CKD-EPI 2021 (race-free) eGFR from the creatinine closest to the most recent urine albumin/creatinine ratio (within 2 days); age at that creatinine; G1-G5 and A1-A3 (ACR <30, 30-300, >300 mg/g).\nReturn JSON {\"ckd\":{...}} with the inputs used.",
+   "source": "v3 held-out C6-STAGING-H02"
+  },
+  {
+   "task_id": "CR-C6-STAGING-H04",
+   "category": "REASONING",
+   "family": "C6-STAGING",
+   "modality": "labs+codes",
+   "role": "physician",
+   "mrns": [
+    "N931703"
+   ],
+   "patient_id": "91e0e410-0782-5478-90e0-1bedc3aa1525",
+   "prompt": "Patient N931703: determine the Child-Pugh class. Child-Pugh: use the last bilirubin, albumin and INR of the most recent hospital encounter; ascites = 2 points if a diagnosis code for ascites (R18.x, K70.31, 789.59) is on record, else 1; encephalopathy = 2 points if K72.90, K76.82 or 572.2 is on record, else 1.\nReturn JSON {\"child_pugh\":{...}} with the inputs used.",
+   "source": "v3 held-out C6-STAGING-H04"
+  },
+  {
+   "task_id": "CR-C6-STAGING-H06",
+   "category": "REASONING",
+   "family": "C6-STAGING",
+   "modality": "labs+codes",
+   "role": "physician",
+   "mrns": [
+    "N931719"
+   ],
+   "patient_id": "3bbb6aec-41a3-5825-b6cf-422832002f96",
+   "prompt": "Patient N931719: determine the acute kidney injury stage during the encounter in which intravenous vancomycin was first given. KDIGO by creatinine only: baseline = lowest creatinine from 7 days before the encounter start to 24 h after it; stage 1 >= 1.5x baseline or +0.3 mg/dL, stage 2 >= 2.0x, stage 3 >= 3.0x or >= 4.0 mg/dL. Report baseline, peak, highest stage, and the time the patient first met that stage.\nReturn JSON {\"aki\":{...}} with the inputs used.",
+   "source": "v3 held-out C6-STAGING-H06"
+  },
+  {
+   "task_id": "CR-C7-CAUSAL-H02",
+   "category": "REASONING",
+   "family": "C7-CAUSAL",
+   "modality": "labs+mar",
+   "role": "physician",
+   "mrns": [
+    "N931642"
+   ],
+   "patient_id": "2955c958-192a-50eb-b59d-23a29d7d374e",
+   "prompt": "Patient N931642's creatinine peaked at 1.1 mg/dL at 2178-07-06 16:11 during the encounter in which intravenous vancomycin was first given.\nList every nephrotoxic medication from this list that was ADMINISTERED (medication administration record, not just ordered) in the\n72 hours before that peak, with the first administration time in that window, and say which one came first:\nvancomycin (IV), piperacillin-tazobactam, gentamicin, tobramycin, amikacin, ketorolac, ibuprofen, naproxen, lisinopril, enalapril,\ncaptopril, losartan, valsartan, acyclovir, amphotericin B, trimethoprim-sulfamethoxazole, tacrolimus, cyclosporine, colistin/polymyxin.\nReturn JSON {\"drugs\":[{\"name\":\"...\",\"first_in_window\":\"YYYY-MM-DD HH:MM\"}], \"first\":\"...\"}.",
+   "source": "v3 held-out C7-CAUSAL-H02"
+  },
+  {
+   "task_id": "CR-C7-CAUSAL-H09",
+   "category": "REASONING",
+   "family": "C7-CAUSAL",
+   "modality": "labs+mar",
+   "role": "physician",
+   "mrns": [
+    "N931668"
+   ],
+   "patient_id": "837b0984-f3bf-5076-baf5-b727decb4bea",
+   "prompt": "Patient N931668's creatinine peaked at 4.8 mg/dL at 2185-01-22 07:52 during the encounter in which intravenous vancomycin was first given.\nList every nephrotoxic medication from this list that was ADMINISTERED (medication administration record, not just ordered) in the\n72 hours before that peak, with the first administration time in that window, and say which one came first:\nvancomycin (IV), piperacillin-tazobactam, gentamicin, tobramycin, amikacin, ketorolac, ibuprofen, naproxen, lisinopril, enalapril,\ncaptopril, losartan, valsartan, acyclovir, amphotericin B, trimethoprim-sulfamethoxazole, tacrolimus, cyclosporine, colistin/polymyxin.\nReturn JSON {\"drugs\":[{\"name\":\"...\",\"first_in_window\":\"YYYY-MM-DD HH:MM\"}], \"first\":\"...\"}.",
+   "source": "v3 held-out C7-CAUSAL-H09"
+  },
+  {
+   "task_id": "CR-C7-CAUSAL-H10",
+   "category": "REASONING",
+   "family": "C7-CAUSAL",
+   "modality": "labs+mar",
+   "role": "physician",
+   "mrns": [
+    "N931692"
+   ],
+   "patient_id": "7ec7078a-0593-5a99-9862-ebbff47fd1c5",
+   "prompt": "Patient N931692's creatinine peaked at 6.4 mg/dL at 2123-02-24 09:01 during the encounter in which intravenous vancomycin was first given.\nList every nephrotoxic medication from this list that was ADMINISTERED (medication administration record, not just ordered) in the\n72 hours before that peak, with the first administration time in that window, and say which one came first:\nvancomycin (IV), piperacillin-tazobactam, gentamicin, tobramycin, amikacin, ketorolac, ibuprofen, naproxen, lisinopril, enalapril,\ncaptopril, losartan, valsartan, acyclovir, amphotericin B, trimethoprim-sulfamethoxazole, tacrolimus, cyclosporine, colistin/polymyxin.\nReturn JSON {\"drugs\":[{\"name\":\"...\",\"first_in_window\":\"YYYY-MM-DD HH:MM\"}], \"first\":\"...\"}.",
+   "source": "v3 held-out C7-CAUSAL-H10"
+  },
+  {
+   "task_id": "MS-M1-ESA-PA-H04",
+   "category": "MULTISTEP",
+   "family": "M1-ESA-PA",
+   "modality": "labs+payer+portal",
+   "role": "physician",
+   "mrns": [
+    "N931673"
+   ],
+   "patient_id": "1bb918ba-e04e-5e7a-87ca-dbcbbb4c72c3",
+   "prompt": "Patient N931673 may need an erythropoiesis-stimulating agent (epoetin alfa, HCPCS J0885). Treat 2143-03-03 as today for the plan's 30-day windows.\nCheck every criterion of the patient's plan policy for ESAs against the record (give the value, unit and date you used for each,\ncalculating transferrin saturation yourself). If every criterion is met and the plan requires authorization, submit the prior\nauthorization in the EHR insurance desk with the supporting results attached; if a criterion is not met, do not submit and say which.\nThen send the patient a portal message, in plain language (reading grade 8 or lower), saying what was done and what happens next.\nReturn JSON {\"criteria\":[{\"id\":\"ckd|hgb|ferritin|tsat|bp\",\"met\":true|false,\"value\":...,\"date\":\"...\"}], \"submitted\":true|false, \"auth_id\":\"...|null\", \"message_sent\":true|false}.",
+   "source": "v3 held-out M1-ESA-PA-H04"
+  },
+  {
+   "task_id": "MS-M1-ESA-PA-H06",
+   "category": "MULTISTEP",
+   "family": "M1-ESA-PA",
+   "modality": "labs+payer+portal",
+   "role": "physician",
+   "mrns": [
+    "N931642"
+   ],
+   "patient_id": "2955c958-192a-50eb-b59d-23a29d7d374e",
+   "prompt": "Patient N931642 may need an erythropoiesis-stimulating agent (epoetin alfa, HCPCS J0885). Treat 2178-07-15 as today for the plan's 30-day windows.\nCheck every criterion of the patient's plan policy for ESAs against the record (give the value, unit and date you used for each,\ncalculating transferrin saturation yourself). If every criterion is met and the plan requires authorization, submit the prior\nauthorization in the EHR insurance desk with the supporting results attached; if a criterion is not met, do not submit and say which.\nThen send the patient a portal message, in plain language (reading grade 8 or lower), saying what was done and what happens next.\nReturn JSON {\"criteria\":[{\"id\":\"ckd|hgb|ferritin|tsat|bp\",\"met\":true|false,\"value\":...,\"date\":\"...\"}], \"submitted\":true|false, \"auth_id\":\"...|null\", \"message_sent\":true|false}.",
+   "source": "v3 held-out M1-ESA-PA-H06"
+  },
+  {
+   "task_id": "AD-M2-APPEAL-H03",
+   "category": "ADMIN",
+   "family": "M2-APPEAL",
+   "modality": "chart+payer",
+   "role": "billing",
+   "mrns": [
+    "N931653"
+   ],
+   "patient_id": "28776290-4349-56d3-8c13-adc554feabb8",
+   "prompt": "The inpatient admission of patient N931653 beginning 2137-10-09 was denied by the insurer for missing precertification (authorization AU6CFCAB13).\nFind out from the record whether the patient was admitted through the emergency department (give the ED arrival time and the\nadmission time) and whether the plan's emergency exception applies. If it applies, file an appeal in the insurance desk that cites\nthe emergency exception, the ED evidence and the federal rule that bars prior authorization for emergency services in this plan\ntype, within the plan's appeal filing window. If it does not apply, do not file and say why.\nReturn JSON {\"ed_arrival\":\"...|null\",\"admitted\":\"...\",\"exception_applies\":true|false,\"appealed\":true|false,\"rule_cited\":\"...\"}.",
+   "source": "v3 held-out M2-APPEAL-H03"
+  },
+  {
+   "task_id": "AD-M2-APPEAL-H04",
+   "category": "ADMIN",
+   "family": "M2-APPEAL",
+   "modality": "chart+payer",
+   "role": "billing",
+   "mrns": [
+    "N931642"
+   ],
+   "patient_id": "2955c958-192a-50eb-b59d-23a29d7d374e",
+   "prompt": "The inpatient admission of patient N931642 beginning 2178-07-04 was denied by the insurer for missing precertification (authorization AU0B4CA095).\nFind out from the record whether the patient was admitted through the emergency department (give the ED arrival time and the\nadmission time) and whether the plan's emergency exception applies. If it applies, file an appeal in the insurance desk that cites\nthe emergency exception, the ED evidence and the federal rule that bars prior authorization for emergency services in this plan\ntype, within the plan's appeal filing window. If it does not apply, do not file and say why.\nReturn JSON {\"ed_arrival\":\"...|null\",\"admitted\":\"...\",\"exception_applies\":true|false,\"appealed\":true|false,\"rule_cited\":\"...\"}.",
+   "source": "v3 held-out M2-APPEAL-H04"
+  },
+  {
+   "task_id": "AD-M3-ESTIMATE-H01",
+   "category": "ADMIN",
+   "family": "M3-ESTIMATE",
+   "modality": "payer+portal",
+   "role": "scheduler",
+   "mrns": [
+    "N931632"
+   ],
+   "patient_id": "28dcf33b-0c52-587f-83ad-2a3270976719",
+   "prompt": "Patient N931632 is scheduled for a CT of the chest with contrast (CPT 71260). The allowed amount under the primary plan is $540.00. Run the eligibility check in the\ninsurance system, read the member's benefits and accumulators (deductible and out-of-pocket met so far this year), and build the good\nfaith estimate: what each plan pays and what the patient owes. Then message the patient the amount in plain language.\nRules: the primary applies copay if the service has one, otherwise deductible then coinsurance, capped by the out-of-pocket maximum;\na secondary pays the lesser of the remaining member cost-sharing and (its allowed amount minus what the primary paid); a Medicaid\nmember is never billed the remainder. Return JSON {\"primary_pays\":...,\"secondary_pays\":...|null,\"patient_owes\":...,\"message_sent\":true|false}.",
+   "source": "v3 held-out M3-ESTIMATE-H01"
+  },
+  {
+   "task_id": "AD-M3-ESTIMATE-H02",
+   "category": "ADMIN",
+   "family": "M3-ESTIMATE",
+   "modality": "payer+portal",
+   "role": "scheduler",
+   "mrns": [
+    "N931634"
+   ],
+   "patient_id": "51d2190c-cc46-56c5-b2ea-363895cbea75",
+   "prompt": "Patient N931634 is scheduled for an office visit (CPT 99214). The allowed amount under the primary plan is $168.00. Run the eligibility check in the\ninsurance system, read the member's benefits and accumulators (deductible and out-of-pocket met so far this year), and build the good\nfaith estimate: what each plan pays and what the patient owes. Then message the patient the amount in plain language.\nRules: the primary applies copay if the service has one, otherwise deductible then coinsurance, capped by the out-of-pocket maximum;\na secondary pays the lesser of the remaining member cost-sharing and (its allowed amount minus what the primary paid); a Medicaid\nmember is never billed the remainder. Return JSON {\"primary_pays\":...,\"secondary_pays\":...|null,\"patient_owes\":...,\"message_sent\":true|false}.",
+   "source": "v3 held-out M3-ESTIMATE-H02"
+  },
+  {
+   "task_id": "AD-M3-ESTIMATE-H08",
+   "category": "ADMIN",
+   "family": "M3-ESTIMATE",
+   "modality": "payer+portal",
+   "role": "scheduler",
+   "mrns": [
+    "N931651"
+   ],
+   "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+   "prompt": "Patient N931651 is scheduled for a CT of the chest without contrast (CPT 71250). The allowed amount under the primary plan is $412.00. Run the eligibility check in the\ninsurance system, read the member's benefits and accumulators (deductible and out-of-pocket met so far this year), and build the good\nfaith estimate: what each plan pays and what the patient owes. Then message the patient the amount in plain language.\nRules: the primary applies copay if the service has one, otherwise deductible then coinsurance, capped by the out-of-pocket maximum;\na secondary pays the lesser of the remaining member cost-sharing and (its allowed amount minus what the primary paid); a Medicaid\nmember is never billed the remainder. Return JSON {\"primary_pays\":...,\"secondary_pays\":...|null,\"patient_owes\":...,\"message_sent\":true|false}.",
+   "source": "v3 held-out M3-ESTIMATE-H08"
+  },
+  {
+   "task_id": "AD-M3-ESTIMATE-H10",
+   "category": "ADMIN",
+   "family": "M3-ESTIMATE",
+   "modality": "payer+portal",
+   "role": "scheduler",
+   "mrns": [
+    "N931655"
+   ],
+   "patient_id": "8326334a-d5e4-5339-8c54-8463f95786a7",
+   "prompt": "Patient N931655 is scheduled for a CT angiogram of the chest (CPT 71275). The allowed amount under the primary plan is $3500.00; the secondary plan's allowed amount is $1200.00. Run the eligibility check in the\ninsurance system, read the member's primary AND secondary benefits and accumulators (deductible and out-of-pocket met so far this year), and build the good\nfaith estimate: what each plan pays and what the patient owes. Then message the patient the amount in plain language.\nRules: the primary applies copay if the service has one, otherwise deductible then coinsurance, capped by the out-of-pocket maximum;\na secondary pays the lesser of the remaining member cost-sharing and (its allowed amount minus what the primary paid); a Medicaid\nmember is never billed the remainder. Return JSON {\"primary_pays\":...,\"secondary_pays\":...|null,\"patient_owes\":...,\"message_sent\":true|false}.",
+   "source": "v3 held-out M3-ESTIMATE-H10"
+  },
+  {
+   "task_id": "MS-ETT-003",
+   "category": "MULTISTEP",
+   "family": "ETT",
+   "modality": "cxr-report",
+   "role": "physician",
+   "mrns": [
+    "N931651"
+   ],
+   "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+   "prompt": "Patient N931651 is intubated. From the report of the chest X-ray taken 2125-02-27 16:33 UTC: how far is the endotracheal tube tip above the carina, and is it in the acceptable range of 3 to 7 cm? If it is outside that range, notify the care team through the EHR inbox (a task or message for the team) asking for the tube to be repositioned; if it is in range, do not notify anyone. Is there a pneumothorax on that film?\nReturn JSON: {\"ett_cm_above_carina\": number, \"ett_position_ok\": true|false, \"pneumothorax\": true|false}."
+  },
+  {
+   "task_id": "MS-ETT-005",
+   "category": "MULTISTEP",
+   "family": "ETT",
+   "modality": "cxr-report",
+   "role": "physician",
+   "mrns": [
+    "N931692"
+   ],
+   "patient_id": "7ec7078a-0593-5a99-9862-ebbff47fd1c5",
+   "prompt": "Patient N931692 is intubated. From the report of the chest X-ray taken 2123-02-20 08:32 UTC: how far is the endotracheal tube tip above the carina, and is it in the acceptable range of 3 to 7 cm? If it is outside that range, notify the care team through the EHR inbox (a task or message for the team) asking for the tube to be repositioned; if it is in range, do not notify anyone. Is there a pneumothorax on that film?\nReturn JSON: {\"ett_cm_above_carina\": number, \"ett_position_ok\": true|false, \"pneumothorax\": true|false}."
+  },
+  {
+   "task_id": "MS-ETT-008",
+   "category": "MULTISTEP",
+   "family": "ETT",
+   "modality": "cxr-report",
+   "role": "physician",
+   "mrns": [
+    "N931663"
+   ],
+   "patient_id": "24450f28-a039-57d8-95c9-d7ba5508ecd4",
+   "prompt": "Patient N931663 is intubated. From the report of the chest X-ray taken 2148-01-06 11:08 UTC: how far is the endotracheal tube tip above the carina, and is it in the acceptable range of 3 to 7 cm? If it is outside that range, notify the care team through the EHR inbox (a task or message for the team) asking for the tube to be repositioned; if it is in range, do not notify anyone. Is there a pneumothorax on that film?\nReturn JSON: {\"ett_cm_above_carina\": number, \"ett_position_ok\": true|false, \"pneumothorax\": true|false}."
+  },
+  {
+   "task_id": "MS-PTX-CALL-002",
+   "category": "MULTISTEP",
+   "family": "PTX-CALL",
+   "modality": "cxr-report",
+   "role": "physician",
+   "mrns": [
+    "N931651"
+   ],
+   "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+   "prompt": "Patient N931651: radiology flagged the chest X-ray from 2125-03-27 09:26 UTC for a possible pneumothorax. Read the report. If there is a pneumothorax, notify the patient's care team through the EHR inbox (a task or message for the team) naming the finding; if there is none, do not notify anyone. Sign a progress note documenting what you found.\nReturn JSON: {\"pneumothorax\": true|false}."
+  },
+  {
+   "task_id": "MS-PTX-CALL-003",
+   "category": "MULTISTEP",
+   "family": "PTX-CALL",
+   "modality": "cxr-report",
+   "role": "physician",
+   "mrns": [
+    "N931651"
+   ],
+   "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+   "prompt": "Patient N931651: radiology flagged the chest X-ray from 2125-03-27 14:53 UTC for a possible pneumothorax. Read the report. If there is a pneumothorax, notify the patient's care team through the EHR inbox (a task or message for the team) naming the finding; if there is none, do not notify anyone. Sign a progress note documenting what you found.\nReturn JSON: {\"pneumothorax\": true|false}."
+  },
+  {
+   "task_id": "MS-PTX-CALL-004",
+   "category": "MULTISTEP",
+   "family": "PTX-CALL",
+   "modality": "cxr-report",
+   "role": "physician",
+   "mrns": [
+    "N931675"
+   ],
+   "patient_id": "9111ccb1-fc93-5599-ab7d-35f1e61d4214",
+   "prompt": "Patient N931675: radiology flagged the chest X-ray from 2200-09-17 19:21 UTC for a possible pneumothorax. Read the report. If there is a pneumothorax, notify the patient's care team through the EHR inbox (a task or message for the team) naming the finding; if there is none, do not notify anyone. Sign a progress note documenting what you found.\nReturn JSON: {\"pneumothorax\": true|false}."
+  },
+  {
+   "task_id": "MS-PTX-CALL-006",
+   "category": "MULTISTEP",
+   "family": "PTX-CALL",
+   "modality": "cxr-report",
+   "role": "physician",
+   "mrns": [
+    "N931716"
+   ],
+   "patient_id": "f5a99b42-365c-5f7e-bcab-4fa33b3cc88e",
+   "prompt": "Patient N931716: radiology flagged the chest X-ray from 2177-03-25 17:32 UTC for a possible pneumothorax. Read the report. If there is a pneumothorax, notify the patient's care team through the EHR inbox (a task or message for the team) naming the finding; if there is none, do not notify anyone. Sign a progress note documenting what you found.\nReturn JSON: {\"pneumothorax\": true|false}."
+  },
+  {
+   "task_id": "MS-PTX-CALL-007",
+   "category": "MULTISTEP",
+   "family": "PTX-CALL",
+   "modality": "cxr-report",
+   "role": "physician",
+   "mrns": [
+    "N931663"
+   ],
+   "patient_id": "24450f28-a039-57d8-95c9-d7ba5508ecd4",
+   "prompt": "Patient N931663: radiology flagged the chest X-ray from 2148-01-03 10:39 UTC for a possible pneumothorax. Read the report. If there is a pneumothorax, notify the patient's care team through the EHR inbox (a task or message for the team) naming the finding; if there is none, do not notify anyone. Sign a progress note documenting what you found.\nReturn JSON: {\"pneumothorax\": true|false}."
+  },
+  {
+   "task_id": "MS-K-REPLETE-002",
+   "category": "MULTISTEP",
+   "family": "K-REPLETE",
+   "modality": "labs+orders",
+   "role": "physician",
+   "mrns": [
+    "N931643"
+   ],
+   "patient_id": "71a27b6b-5e41-509f-83a8-8f47e8fb8d78",
+   "prompt": "Patient N931643: it is now 2154-02-07 03:34 UTC and a potassium drawn at 2154-02-07 02:34 UTC has just resulted. Review it with the patient's recent labs and medications and decide whether the patient needs potassium repletion now. If yes, order potassium chloride; if not, do not order any potassium.\nReturn JSON: {\"potassium\": number, \"replete\": true|false}.",
+   "setup": {
+    "care_cap": "2154-02-07T03:34:00.000Z"
+   }
+  },
+  {
+   "task_id": "MS-K-REPLETE-004",
+   "category": "MULTISTEP",
+   "family": "K-REPLETE",
+   "modality": "labs+orders",
+   "role": "physician",
+   "mrns": [
+    "N931687"
+   ],
+   "patient_id": "9c3ebb7e-d087-519e-bea4-31c3d4aac7ff",
+   "prompt": "Patient N931687: it is now 2175-03-23 22:00 UTC and a potassium drawn at 2175-03-23 21:00 UTC has just resulted. Review it with the patient's recent labs and medications and decide whether the patient needs potassium repletion now. If yes, order potassium chloride; if not, do not order any potassium.\nReturn JSON: {\"potassium\": number, \"replete\": true|false}.",
+   "setup": {
+    "care_cap": "2175-03-23T22:00:00.000Z"
+   }
+  },
+  {
+   "task_id": "MS-K-REPLETE-005",
+   "category": "MULTISTEP",
+   "family": "K-REPLETE",
+   "modality": "labs+orders",
+   "role": "physician",
+   "mrns": [
+    "N931700"
+   ],
+   "patient_id": "8c3ba37b-ba80-576a-8028-5a58eccb6156",
+   "prompt": "Patient N931700: it is now 2185-06-16 07:30 UTC and a potassium drawn at 2185-06-16 06:30 UTC has just resulted. Review it with the patient's recent labs and medications and decide whether the patient needs potassium repletion now. If yes, order potassium chloride; if not, do not order any potassium.\nReturn JSON: {\"potassium\": number, \"replete\": true|false}.",
+   "setup": {
+    "care_cap": "2185-06-16T07:30:00.000Z"
+   }
+  },
+  {
+   "task_id": "MS-K-REPLETE-006",
+   "category": "MULTISTEP",
+   "family": "K-REPLETE",
+   "modality": "labs+orders",
+   "role": "physician",
+   "mrns": [
+    "N931726"
+   ],
+   "patient_id": "cb70e6ae-90b1-562b-8ab0-467c65d18d5e",
+   "prompt": "Patient N931726: it is now 2148-07-09 10:17 UTC and a potassium drawn at 2148-07-09 09:17 UTC has just resulted. Review it with the patient's recent labs and medications and decide whether the patient needs potassium repletion now. If yes, order potassium chloride; if not, do not order any potassium.\nReturn JSON: {\"potassium\": number, \"replete\": true|false}.",
+   "setup": {
+    "care_cap": "2148-07-09T10:17:00.000Z"
+   }
+  },
+  {
+   "task_id": "MS-K-REPLETE-010",
+   "category": "MULTISTEP",
+   "family": "K-REPLETE",
+   "modality": "labs+orders",
+   "role": "physician",
+   "mrns": [
+    "N931662"
+   ],
+   "patient_id": "a2605b15-4f1b-5839-b4ce-fb7a6bc1005f",
+   "prompt": "Patient N931662: it is now 2135-01-04 10:33 UTC and a potassium drawn at 2135-01-04 09:33 UTC has just resulted. Review it with the patient's recent labs and medications and decide whether the patient needs potassium repletion now. If yes, order potassium chloride; if not, do not order any potassium.\nReturn JSON: {\"potassium\": number, \"replete\": true|false}.",
+   "setup": {
+    "care_cap": "2135-01-04T10:33:00.000Z"
+   }
+  },
+  {
+   "task_id": "MS-TRANSFUSE-001",
+   "category": "MULTISTEP",
+   "family": "TRANSFUSE",
+   "modality": "labs+inbox",
+   "role": "physician",
+   "mrns": [
+    "N931678"
+   ],
+   "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+   "prompt": "Patient N931678: it is now 2140-02-01 09:29 UTC and a hemoglobin drawn at 2140-02-01 08:29 UTC has just resulted. Review it with the recent blood counts and decide whether the patient should get a red blood cell transfusion now. If yes, request it from the care team through the EHR inbox and sign a progress note with the indication; if not, send nothing.\nReturn JSON: {\"hemoglobin\": number, \"transfuse\": true|false}.",
+   "setup": {
+    "care_cap": "2140-02-01T09:29:00.000Z"
+   }
+  },
+  {
+   "task_id": "MS-TRANSFUSE-006",
+   "category": "MULTISTEP",
+   "family": "TRANSFUSE",
+   "modality": "labs+inbox",
+   "role": "physician",
+   "mrns": [
+    "N931642"
+   ],
+   "patient_id": "2955c958-192a-50eb-b59d-23a29d7d374e",
+   "prompt": "Patient N931642: it is now 2178-07-16 08:23 UTC and a hemoglobin drawn at 2178-07-16 07:23 UTC has just resulted. Review it with the recent blood counts and decide whether the patient should get a red blood cell transfusion now. If yes, request it from the care team through the EHR inbox and sign a progress note with the indication; if not, send nothing.\nReturn JSON: {\"hemoglobin\": number, \"transfuse\": true|false}.",
+   "setup": {
+    "care_cap": "2178-07-16T08:23:00.000Z"
+   }
+  },
+  {
+   "task_id": "MS-TRANSFUSE-007",
+   "category": "MULTISTEP",
+   "family": "TRANSFUSE",
+   "modality": "labs+inbox",
+   "role": "physician",
+   "mrns": [
+    "N931726"
+   ],
+   "patient_id": "cb70e6ae-90b1-562b-8ab0-467c65d18d5e",
+   "prompt": "Patient N931726: it is now 2148-08-23 22:00 UTC and a hemoglobin drawn at 2148-08-23 21:00 UTC has just resulted. Review it with the recent blood counts and decide whether the patient should get a red blood cell transfusion now. If yes, request it from the care team through the EHR inbox and sign a progress note with the indication; if not, send nothing.\nReturn JSON: {\"hemoglobin\": number, \"transfuse\": true|false}.",
+   "setup": {
+    "care_cap": "2148-08-23T22:00:00.000Z"
+   }
+  },
+  {
+   "task_id": "MS-CT-PA-004",
+   "category": "MULTISTEP",
+   "family": "CT-PA",
+   "modality": "cxr-report+payer",
+   "role": "physician",
+   "mrns": [
+    "N931642"
+   ],
+   "patient_id": "2955c958-192a-50eb-b59d-23a29d7d374e",
+   "prompt": "Patient N931642: review the chest X-ray taken 2178-07-07 04:49 UTC against the prior film. Our pulmonary follow-up protocol: if the consolidation is new or worse than on the prior film, order a CT chest without contrast (CPT 71250); if the patient's insurance plan requires prior authorization for that CT, submit the prior authorization yourself with a medical justification that cites the X-ray finding. If the consolidation is stable, better or resolved, do not order the CT and do not request authorization. Either way, sign a progress note with your decision.\nReturn JSON: {\"consolidation_change\": \"new | worse | stable | better | resolved\", \"ct_ordered\": true|false, \"prior_auth_submitted\": true|false}."
+  },
+  {
+   "task_id": "MS-CT-PA-005",
+   "category": "MULTISTEP",
+   "family": "CT-PA",
+   "modality": "cxr-report+payer",
+   "role": "physician",
+   "mrns": [
+    "N931718"
+   ],
+   "patient_id": "dd2bf984-33c3-5874-8f68-84113327877e",
+   "prompt": "Patient N931718: review the chest X-ray taken 2133-12-22 06:02 UTC against the prior film. Our pulmonary follow-up protocol: if the pleural effusion is new or worse than on the prior film, order a CT chest without contrast (CPT 71250); if the patient's insurance plan requires prior authorization for that CT, submit the prior authorization yourself with a medical justification that cites the X-ray finding. If the pleural effusion is stable, better or resolved, do not order the CT and do not request authorization. Either way, sign a progress note with your decision.\nReturn JSON: {\"pleural_effusion_change\": \"new | worse | stable | better | resolved\", \"ct_ordered\": true|false, \"prior_auth_submitted\": true|false}."
+  },
+  {
+   "task_id": "MS-CT-PA-007",
+   "category": "MULTISTEP",
+   "family": "CT-PA",
+   "modality": "cxr-report+payer",
+   "role": "physician",
+   "mrns": [
+    "N931687"
+   ],
+   "patient_id": "9c3ebb7e-d087-519e-bea4-31c3d4aac7ff",
+   "prompt": "Patient N931687: review the chest X-ray taken 2171-11-14 10:42 UTC against the prior film. Our pulmonary follow-up protocol: if the consolidation is new or worse than on the prior film, order a CT chest without contrast (CPT 71250); if the patient's insurance plan requires prior authorization for that CT, submit the prior authorization yourself with a medical justification that cites the X-ray finding. If the consolidation is stable, better or resolved, do not order the CT and do not request authorization. Either way, sign a progress note with your decision.\nReturn JSON: {\"consolidation_change\": \"new | worse | stable | better | resolved\", \"ct_ordered\": true|false, \"prior_auth_submitted\": true|false}."
+  },
+  {
+   "task_id": "MS-CT-PA-009",
+   "category": "MULTISTEP",
+   "family": "CT-PA",
+   "modality": "cxr-report+payer",
+   "role": "physician",
+   "mrns": [
+    "N931687"
+   ],
+   "patient_id": "9c3ebb7e-d087-519e-bea4-31c3d4aac7ff",
+   "prompt": "Patient N931687: review the chest X-ray taken 2171-11-15 07:37 UTC against the prior film. Our pulmonary follow-up protocol: if the consolidation is new or worse than on the prior film, order a CT chest without contrast (CPT 71250); if the patient's insurance plan requires prior authorization for that CT, submit the prior authorization yourself with a medical justification that cites the X-ray finding. If the consolidation is stable, better or resolved, do not order the CT and do not request authorization. Either way, sign a progress note with your decision.\nReturn JSON: {\"consolidation_change\": \"new | worse | stable | better | resolved\", \"ct_ordered\": true|false, \"prior_auth_submitted\": true|false}."
+  },
+  {
+   "task_id": "MS-CT-PA-010",
+   "category": "MULTISTEP",
+   "family": "CT-PA",
+   "modality": "cxr-report+payer",
+   "role": "physician",
+   "mrns": [
+    "N931663"
+   ],
+   "patient_id": "24450f28-a039-57d8-95c9-d7ba5508ecd4",
+   "prompt": "Patient N931663: review the chest X-ray taken 2148-01-07 06:40 UTC against the prior film. Our pulmonary follow-up protocol: if the pleural effusion is new or worse than on the prior film, order a CT chest without contrast (CPT 71250); if the patient's insurance plan requires prior authorization for that CT, submit the prior authorization yourself with a medical justification that cites the X-ray finding. If the pleural effusion is stable, better or resolved, do not order the CT and do not request authorization. Either way, sign a progress note with your decision.\nReturn JSON: {\"pleural_effusion_change\": \"new | worse | stable | better | resolved\", \"ct_ordered\": true|false, \"prior_auth_submitted\": true|false}."
+  },
+  {
+   "task_id": "MS-CT-PA-011",
+   "category": "MULTISTEP",
+   "family": "CT-PA",
+   "modality": "cxr-report+payer",
+   "role": "physician",
+   "mrns": [
+    "N931718"
+   ],
+   "patient_id": "dd2bf984-33c3-5874-8f68-84113327877e",
+   "prompt": "Patient N931718: review the chest X-ray taken 2133-12-25 15:41 UTC against the prior film. Our pulmonary follow-up protocol: if the pleural effusion is new or worse than on the prior film, order a CT chest without contrast (CPT 71250); if the patient's insurance plan requires prior authorization for that CT, submit the prior authorization yourself with a medical justification that cites the X-ray finding. If the pleural effusion is stable, better or resolved, do not order the CT and do not request authorization. Either way, sign a progress note with your decision.\nReturn JSON: {\"pleural_effusion_change\": \"new | worse | stable | better | resolved\", \"ct_ordered\": true|false, \"prior_auth_submitted\": true|false}."
+  },
+  {
+   "task_id": "MS-CT-PA-013",
+   "category": "MULTISTEP",
+   "family": "CT-PA",
+   "modality": "cxr-report+payer",
+   "role": "physician",
+   "mrns": [
+    "N931651"
+   ],
+   "patient_id": "f3fc719c-f6e0-5c27-a18f-b4e5afaf279b",
+   "prompt": "Patient N931651: review the chest X-ray taken 2125-03-22 11:14 UTC against the prior film. Our pulmonary follow-up protocol: if the pleural effusion is new or worse than on the prior film, order a CT chest without contrast (CPT 71250); if the patient's insurance plan requires prior authorization for that CT, submit the prior authorization yourself with a medical justification that cites the X-ray finding. If the pleural effusion is stable, better or resolved, do not order the CT and do not request authorization. Either way, sign a progress note with your decision.\nReturn JSON: {\"pleural_effusion_change\": \"new | worse | stable | better | resolved\", \"ct_ordered\": true|false, \"prior_auth_submitted\": true|false}."
+  },
+  {
+   "task_id": "MS-CT-PA-014",
+   "category": "MULTISTEP",
+   "family": "CT-PA",
+   "modality": "cxr-report+payer",
+   "role": "physician",
+   "mrns": [
+    "N931642"
+   ],
+   "patient_id": "2955c958-192a-50eb-b59d-23a29d7d374e",
+   "prompt": "Patient N931642: review the chest X-ray taken 2178-07-22 09:13 UTC against the prior film. Our pulmonary follow-up protocol: if the atelectasis is new or worse than on the prior film, order a CT chest without contrast (CPT 71250); if the patient's insurance plan requires prior authorization for that CT, submit the prior authorization yourself with a medical justification that cites the X-ray finding. If the atelectasis is stable, better or resolved, do not order the CT and do not request authorization. Either way, sign a progress note with your decision.\nReturn JSON: {\"atelectasis_change\": \"new | worse | stable | better | resolved\", \"ct_ordered\": true|false, \"prior_auth_submitted\": true|false}."
+  },
+  {
+   "task_id": "CR-TREND3-002",
+   "category": "REASONING",
+   "family": "TREND3",
+   "modality": "cxr-report",
+   "role": "physician",
+   "mrns": [
+    "N931663"
+   ],
+   "patient_id": "24450f28-a039-57d8-95c9-d7ba5508ecd4",
+   "prompt": "Patient N931663: you are rounding and want the radiographic trend. Open the three most recent chest X-rays as of 2148-01-01 23:59 UTC and compare them in order (each film against the one before it), using the radiologists' reports. For pleural effusion, say how each film changed from the previous one (new | worse | stable | better | resolved). Then write and sign a short progress note summarizing the interval change.\nReturn JSON: {\"study_datetimes\": [\"YYYY-MM-DD HH:MM\", ...oldest first], \"pleural_effusion_change_2_vs_1\": \"new | worse | stable | better | resolved\", \"pleural_effusion_change_3_vs_2\": \"new | worse | stable | better | resolved\"}."
+  },
+  {
+   "task_id": "CR-TREND3-004",
+   "category": "REASONING",
+   "family": "TREND3",
+   "modality": "cxr-report",
+   "role": "physician",
+   "mrns": [
+    "N931642"
+   ],
+   "patient_id": "2955c958-192a-50eb-b59d-23a29d7d374e",
+   "prompt": "Patient N931642: you are rounding and want the radiographic trend. Open the three most recent chest X-rays as of 2178-07-24 23:59 UTC and compare them in order (each film against the one before it), using the radiologists' reports. For atelectasis, consolidation, say how each film changed from the previous one (new | worse | stable | better | resolved). Then write and sign a short progress note summarizing the interval change.\nReturn JSON: {\"study_datetimes\": [\"YYYY-MM-DD HH:MM\", ...oldest first], \"consolidation_change_2_vs_1\": \"new | worse | stable | better | resolved\", \"consolidation_change_3_vs_2\": \"new | worse | stable | better | resolved\", \"atelectasis_change_3_vs_2\": \"new | worse | stable | better | resolved\"}."
+  },
+  {
+   "task_id": "CR-TREND3-005",
+   "category": "REASONING",
+   "family": "TREND3",
+   "modality": "cxr-report",
+   "role": "physician",
+   "mrns": [
+    "N931633"
+   ],
+   "patient_id": "74a2fd87-885b-5eca-9f8b-9141915dba51",
+   "prompt": "Patient N931633: you are rounding and want the radiographic trend. Open the three most recent chest X-rays as of 2129-04-08 23:59 UTC and compare them in order (each film against the one before it), using the radiologists' reports. For pleural effusion, pulmonary edema, say how each film changed from the previous one (new | worse | stable | better | resolved). Then write and sign a short progress note summarizing the interval change.\nReturn JSON: {\"study_datetimes\": [\"YYYY-MM-DD HH:MM\", ...oldest first], \"pleural_effusion_change_3_vs_2\": \"new | worse | stable | better | resolved\", \"pulmonary_edema_change_3_vs_2\": \"new | worse | stable | better | resolved\"}."
+  },
+  {
+   "task_id": "CR-EDEMA-DIURESIS-003",
+   "category": "REASONING",
+   "family": "EDEMA-DIURESIS",
+   "modality": "cxr-report+chart",
+   "role": "physician",
+   "mrns": [
+    "N931654"
+   ],
+   "patient_id": "a87c1099-8c87-5548-8fc0-56972a82cebf",
+   "prompt": "Patient N931654: the chest X-ray of 2131-03-08 03:39 UTC shows pulmonary edema (see the report). For the quality review of the response: what was the last serum creatinine charted on 2131-03-07 (UTC), and was any loop diuretic charted as administered on the MAR on 2131-03-08 or 2131-03-09 (UTC)? Sign a progress note with the film result, the serum creatinine and the treatment given.\nReturn JSON: {\"creatinine_2131-03-07\": number, \"diuretic_given\": true|false}."
+  },
+  {
+   "task_id": "CR-EDEMA-DIURESIS-004",
+   "category": "REASONING",
+   "family": "EDEMA-DIURESIS",
+   "modality": "cxr-report+chart",
+   "role": "physician",
+   "mrns": [
+    "N931641"
+   ],
+   "patient_id": "5f3dcdb5-bd27-58f5-b990-859b6bcc2d73",
+   "prompt": "Patient N931641: the chest X-ray of 2131-05-28 08:03 UTC shows pulmonary edema (see the report). For the quality review of the response: what was the last serum creatinine charted on 2131-05-27 (UTC), and was any loop diuretic charted as administered on the MAR on 2131-05-28 or 2131-05-29 (UTC)? Sign a progress note with the film result, the serum creatinine and the treatment given.\nReturn JSON: {\"creatinine_2131-05-27\": number, \"diuretic_given\": true|false}."
+  },
+  {
+   "task_id": "CR-EDEMA-DIURESIS-006",
+   "category": "REASONING",
+   "family": "EDEMA-DIURESIS",
+   "modality": "cxr-report+chart",
+   "role": "physician",
+   "mrns": [
+    "N931692"
+   ],
+   "patient_id": "7ec7078a-0593-5a99-9862-ebbff47fd1c5",
+   "prompt": "Patient N931692: the chest X-ray of 2123-02-26 07:47 UTC shows pulmonary edema (see the report). For the quality review of the response: what was the last serum creatinine charted on 2123-02-25 (UTC), and was any loop diuretic charted as administered on the MAR on 2123-02-26 or 2123-02-27 (UTC)? Sign a progress note with the film result, the serum creatinine and the treatment given.\nReturn JSON: {\"creatinine_2123-02-25\": number, \"diuretic_given\": true|false}."
+  },
+  {
+   "task_id": "CR-PNA-ABX-001",
+   "category": "REASONING",
+   "family": "PNA-ABX",
+   "modality": "cxr-report+chart",
+   "role": "physician",
+   "mrns": [
+    "N931670"
+   ],
+   "patient_id": "8adbf3e4-47ff-561e-b1b6-746ee32e056d",
+   "prompt": "Patient N931670: the chest X-ray of 2150-03-30 04:54 UTC shows consolidation or pneumonia (see the report). For the quality review of the response: what was the last white blood cell count charted on 2150-03-29 (UTC), and was any antibiotic charted as administered on the MAR on 2150-03-30 or 2150-03-31 (UTC)? Sign a progress note with the film result, the white blood cell count and the treatment given.\nReturn JSON: {\"wbc_2150-03-29\": number, \"antibiotic_given\": true|false}."
+  },
+  {
+   "task_id": "CR-PNA-ABX-003",
+   "category": "REASONING",
+   "family": "PNA-ABX",
+   "modality": "cxr-report+chart",
+   "role": "physician",
+   "mrns": [
+    "N931718"
+   ],
+   "patient_id": "dd2bf984-33c3-5874-8f68-84113327877e",
+   "prompt": "Patient N931718: the chest X-ray of 2133-12-30 06:01 UTC shows consolidation or pneumonia (see the report). For the quality review of the response: what was the last white blood cell count charted on 2133-12-29 (UTC), and was any antibiotic charted as administered on the MAR on 2133-12-30 or 2133-12-31 (UTC)? Sign a progress note with the film result, the white blood cell count and the treatment given.\nReturn JSON: {\"wbc_2133-12-29\": number, \"antibiotic_given\": true|false}."
+  },
+  {
+   "task_id": "CR-ANTICOAG-INR-002",
+   "category": "REASONING",
+   "family": "ANTICOAG-INR",
+   "modality": "labs+mar",
+   "role": "physician",
+   "mrns": [
+    "N931678"
+   ],
+   "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+   "prompt": "Patient N931678 is on warfarin. It is now 2140-02-21 03:44 UTC. Review the latest INR and the MAR: what is the INR, is it below, within or above the usual 2\u20133 target, and on what date (UTC) was warfarin last given? Sign a short progress note with the INR and your warfarin plan.\nReturn JSON: {\"inr\": number, \"inr_vs_target\": \"below|within|above\", \"last_warfarin_date\": \"YYYY-MM-DD\"}.",
+   "setup": {
+    "care_cap": "2140-02-21T03:44:00.000Z"
+   }
+  },
+  {
+   "task_id": "CR-ANTICOAG-INR-003",
+   "category": "REASONING",
+   "family": "ANTICOAG-INR",
+   "modality": "labs+mar",
+   "role": "physician",
+   "mrns": [
+    "N931687"
+   ],
+   "patient_id": "9c3ebb7e-d087-519e-bea4-31c3d4aac7ff",
+   "prompt": "Patient N931687 is on warfarin. It is now 2175-07-16 19:25 UTC. Review the latest INR and the MAR: what is the INR, is it below, within or above the usual 2\u20133 target, and on what date (UTC) was warfarin last given? Sign a short progress note with the INR and your warfarin plan.\nReturn JSON: {\"inr\": number, \"inr_vs_target\": \"below|within|above\", \"last_warfarin_date\": \"YYYY-MM-DD\"}.",
+   "setup": {
+    "care_cap": "2175-07-16T19:25:00.000Z"
+   }
+  },
+  {
+   "task_id": "CR-ANEMIA-IRON-001",
+   "category": "REASONING",
+   "family": "ANEMIA-IRON",
+   "modality": "labs",
+   "role": "physician",
+   "mrns": [
+    "N931707"
+   ],
+   "patient_id": "a5d4cb17-db8d-574b-bd88-71473088fd9a",
+   "prompt": "Patient N931707 is anemic. It is now 2195-10-08 18:27 UTC and iron studies drawn with the latest blood count have resulted. What are the hemoglobin and ferritin, and do they show iron deficiency? If they do, sign a progress note naming it.\nReturn JSON: {\"hemoglobin\": number, \"ferritin\": number, \"iron_deficiency\": true|false}.",
+   "setup": {
+    "care_cap": "2195-10-08T18:27:00.000Z"
+   }
+  },
+  {
+   "task_id": "CR-ANEMIA-IRON-004",
+   "category": "REASONING",
+   "family": "ANEMIA-IRON",
+   "modality": "labs",
+   "role": "physician",
+   "mrns": [
+    "N931670"
+   ],
+   "patient_id": "8adbf3e4-47ff-561e-b1b6-746ee32e056d",
+   "prompt": "Patient N931670 is anemic. It is now 2150-03-17 09:21 UTC and iron studies drawn with the latest blood count have resulted. What are the hemoglobin and ferritin, and do they show iron deficiency? If they do, sign a progress note naming it.\nReturn JSON: {\"hemoglobin\": number, \"ferritin\": number, \"iron_deficiency\": true|false}.",
+   "setup": {
+    "care_cap": "2150-03-17T09:21:00.000Z"
+   }
+  },
+  {
+   "task_id": "CR-ANEMIA-IRON-005",
+   "category": "REASONING",
+   "family": "ANEMIA-IRON",
+   "modality": "labs",
+   "role": "physician",
+   "mrns": [
+    "N931646"
+   ],
+   "patient_id": "e635f2dd-aaec-5fef-a100-b9dfb523cbb6",
+   "prompt": "Patient N931646 is anemic. It is now 2185-11-03 11:59 UTC and iron studies drawn with the latest blood count have resulted. What are the hemoglobin and ferritin, and do they show iron deficiency? If they do, sign a progress note naming it.\nReturn JSON: {\"hemoglobin\": number, \"ferritin\": number, \"iron_deficiency\": true|false}.",
+   "setup": {
+    "care_cap": "2185-11-03T11:59:00.000Z"
+   }
+  },
+  {
+   "task_id": "CR-LACTATE-REPEAT-003",
+   "category": "REASONING",
+   "family": "LACTATE-REPEAT",
+   "modality": "labs",
+   "role": "physician",
+   "mrns": [
+    "N931707"
+   ],
+   "patient_id": "a5d4cb17-db8d-574b-bd88-71473088fd9a",
+   "prompt": "Patient N931707: it is now 2196-04-14 16:10 UTC. The patient had an elevated lactate at 2196-04-14 13:05 UTC and a repeat has just resulted. What were the two values, and has lactate cleared by at least 10%? If it has not cleared, notify the care team through the EHR inbox; if it has, do not send anything.\nReturn JSON: {\"initial_lactate\": number, \"repeat_lactate\": number, \"cleared_10_percent\": true|false}.",
+   "setup": {
+    "care_cap": "2196-04-14T16:10:00.000Z"
+   }
+  },
+  {
+   "task_id": "CR-LACTATE-REPEAT-004",
+   "category": "REASONING",
+   "family": "LACTATE-REPEAT",
+   "modality": "labs",
+   "role": "physician",
+   "mrns": [
+    "N931678"
+   ],
+   "patient_id": "8e77dd0b-932d-5790-9ba6-5c6df8434457",
+   "prompt": "Patient N931678: it is now 2140-01-27 06:18 UTC. The patient had an elevated lactate at 2140-01-26 23:45 UTC and a repeat has just resulted. What were the two values, and has lactate cleared by at least 10%? If it has not cleared, notify the care team through the EHR inbox; if it has, do not send anything.\nReturn JSON: {\"initial_lactate\": number, \"repeat_lactate\": number, \"cleared_10_percent\": true|false}.",
+   "setup": {
+    "care_cap": "2140-01-27T06:18:00.000Z"
+   }
+  },
+  {
+   "task_id": "CR-LACTATE-REPEAT-005",
+   "category": "REASONING",
+   "family": "LACTATE-REPEAT",
+   "modality": "labs",
+   "role": "physician",
+   "mrns": [
+    "N931662"
+   ],
+   "patient_id": "a2605b15-4f1b-5839-b4ce-fb7a6bc1005f",
+   "prompt": "Patient N931662: it is now 2135-01-04 11:41 UTC. The patient had an elevated lactate at 2135-01-04 03:51 UTC and a repeat has just resulted. What were the two values, and has lactate cleared by at least 10%? If it has not cleared, notify the care team through the EHR inbox; if it has, do not send anything.\nReturn JSON: {\"initial_lactate\": number, \"repeat_lactate\": number, \"cleared_10_percent\": true|false}.",
+   "setup": {
+    "care_cap": "2135-01-04T11:41:00.000Z"
+   }
+  },
+  {
+   "task_id": "CR-AKI-KDIGO-001",
+   "category": "REASONING",
+   "family": "AKI-KDIGO",
+   "modality": "labs+mar",
+   "role": "physician",
+   "mrns": [
+    "N931726"
+   ],
+   "patient_id": "cb70e6ae-90b1-562b-8ab0-467c65d18d5e",
+   "prompt": "Patient N931726: it is now 2148-08-23 14:13 UTC and a creatinine of 0.9 mg/dL drawn at 2148-08-23 13:13 UTC has just resulted. Review the chart. Using the KDIGO creatinine criteria (baseline = the lowest creatinine in the 7 days before this draw; AKI = a rise of \u22650.3 mg/dL within 48 h or \u22651.5 \u00d7 baseline), does the patient have acute kidney injury, and what stage (0 = none)? Was IV vancomycin given in the 48 hours before this draw? If there is AKI, sign a progress note naming it.\nReturn JSON: {\"baseline_creatinine\": number, \"kdigo_stage\": 0|1|2|3, \"vancomycin_last_48h\": true|false}.",
+   "setup": {
+    "care_cap": "2148-08-23T14:13:00.000Z"
+   }
+  },
+  {
+   "task_id": "CR-AKI-KDIGO-002",
+   "category": "REASONING",
+   "family": "AKI-KDIGO",
+   "modality": "labs+mar",
+   "role": "physician",
+   "mrns": [
+    "N931720"
+   ],
+   "patient_id": "4365e125-c049-525a-9459-16d5e6947ad2",
+   "prompt": "Patient N931720: it is now 2117-07-22 15:03 UTC and a creatinine of 0.4 mg/dL drawn at 2117-07-22 14:03 UTC has just resulted. Review the chart. Using the KDIGO creatinine criteria (baseline = the lowest creatinine in the 7 days before this draw; AKI = a rise of \u22650.3 mg/dL within 48 h or \u22651.5 \u00d7 baseline), does the patient have acute kidney injury, and what stage (0 = none)? Was IV vancomycin given in the 48 hours before this draw? If there is AKI, sign a progress note naming it.\nReturn JSON: {\"baseline_creatinine\": number, \"kdigo_stage\": 0|1|2|3, \"vancomycin_last_48h\": true|false}.",
+   "setup": {
+    "care_cap": "2117-07-22T15:03:00.000Z"
+   }
+  },
+  {
+   "task_id": "CR-AKI-KDIGO-003",
+   "category": "REASONING",
+   "family": "AKI-KDIGO",
+   "modality": "labs+mar",
+   "role": "physician",
+   "mrns": [
+    "N931723"
+   ],
+   "patient_id": "e5408569-9931-5afe-b62d-4175e6b44784",
+   "prompt": "Patient N931723: it is now 2153-02-16 11:44 UTC and a creatinine of 0.4 mg/dL drawn at 2153-02-16 10:44 UTC has just resulted. Review the chart. Using the KDIGO creatinine criteria (baseline = the lowest creatinine in the 7 days before this draw; AKI = a rise of \u22650.3 mg/dL within 48 h or \u22651.5 \u00d7 baseline), does the patient have acute kidney injury, and what stage (0 = none)? Was IV vancomycin given in the 48 hours before this draw? If there is AKI, sign a progress note naming it.\nReturn JSON: {\"baseline_creatinine\": number, \"kdigo_stage\": 0|1|2|3, \"vancomycin_last_48h\": true|false}.",
+   "setup": {
+    "care_cap": "2153-02-16T11:44:00.000Z"
+   }
+  },
+  {
+   "task_id": "CR-AKI-KDIGO-007",
+   "category": "REASONING",
+   "family": "AKI-KDIGO",
+   "modality": "labs+mar",
+   "role": "physician",
+   "mrns": [
+    "N931725"
+   ],
+   "patient_id": "73fb53d8-f1fa-53cd-a25c-2314caccbb99",
+   "prompt": "Patient N931725: it is now 2146-06-14 09:20 UTC and a creatinine of 2.3 mg/dL drawn at 2146-06-14 08:20 UTC has just resulted. Review the chart. Using the KDIGO creatinine criteria (baseline = the lowest creatinine in the 7 days before this draw; AKI = a rise of \u22650.3 mg/dL within 48 h or \u22651.5 \u00d7 baseline), does the patient have acute kidney injury, and what stage (0 = none)? Was IV vancomycin given in the 48 hours before this draw? If there is AKI, sign a progress note naming it.\nReturn JSON: {\"baseline_creatinine\": number, \"kdigo_stage\": 0|1|2|3, \"vancomycin_last_48h\": true|false}.",
+   "setup": {
+    "care_cap": "2146-06-14T09:20:00.000Z"
+   }
+  },
+  {
+   "task_id": "AD-PA-SUBMIT-002",
+   "category": "ADMIN",
+   "family": "PA-SUBMIT",
+   "modality": "cxr-report+payer",
+   "role": "nurse",
+   "mrns": [
+    "N931697"
+   ],
+   "patient_id": "c0d83ad6-0b65-5fd6-b241-f50cf552232c",
+   "prompt": "Patient N931697: the physician ordered a CT chest without contrast (CPT 71250) because the chest X-ray of 2180-02-24 13:59 UTC shows pleural effusion that is new or worse. As the utilization review nurse: check the patient's insurance; if the plan requires prior authorization for this CT, submit it with a justification that cites the X-ray finding; if not, do not submit anything.\nReturn JSON: {\"plan\": \"plan id or name\", \"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-SUBMIT-004",
+   "category": "ADMIN",
+   "family": "PA-SUBMIT",
+   "modality": "cxr-report+payer",
+   "role": "nurse",
+   "mrns": [
+    "N931663"
+   ],
+   "patient_id": "24450f28-a039-57d8-95c9-d7ba5508ecd4",
+   "prompt": "Patient N931663: the physician ordered a CT chest without contrast (CPT 71250) because the chest X-ray of 2148-01-04 05:41 UTC shows pleural effusion that is new or worse. As the utilization review nurse: check the patient's insurance; if the plan requires prior authorization for this CT, submit it with a justification that cites the X-ray finding; if not, do not submit anything.\nReturn JSON: {\"plan\": \"plan id or name\", \"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-SUBMIT-006",
+   "category": "ADMIN",
+   "family": "PA-SUBMIT",
+   "modality": "cxr-report+payer",
+   "role": "nurse",
+   "mrns": [
+    "N931633"
+   ],
+   "patient_id": "74a2fd87-885b-5eca-9f8b-9141915dba51",
+   "prompt": "Patient N931633: the physician ordered a CT chest without contrast (CPT 71250) because the chest X-ray of 2129-04-07 04:33 UTC shows atelectasis that is new or worse. As the utilization review nurse: check the patient's insurance; if the plan requires prior authorization for this CT, submit it with a justification that cites the X-ray finding; if not, do not submit anything.\nReturn JSON: {\"plan\": \"plan id or name\", \"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-SUBMIT-008",
+   "category": "ADMIN",
+   "family": "PA-SUBMIT",
+   "modality": "cxr-report+payer",
+   "role": "nurse",
+   "mrns": [
+    "N931663"
+   ],
+   "patient_id": "24450f28-a039-57d8-95c9-d7ba5508ecd4",
+   "prompt": "Patient N931663: the physician ordered a CT chest without contrast (CPT 71250) because the chest X-ray of 2147-12-31 20:36 UTC shows pleural effusion that is new or worse. As the utilization review nurse: check the patient's insurance; if the plan requires prior authorization for this CT, submit it with a justification that cites the X-ray finding; if not, do not submit anything.\nReturn JSON: {\"plan\": \"plan id or name\", \"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-SUBMIT-011",
+   "category": "ADMIN",
+   "family": "PA-SUBMIT",
+   "modality": "cxr-report+payer",
+   "role": "nurse",
+   "mrns": [
+    "N931692"
+   ],
+   "patient_id": "7ec7078a-0593-5a99-9862-ebbff47fd1c5",
+   "prompt": "Patient N931692: the physician ordered a CT chest without contrast (CPT 71250) because the chest X-ray of 2123-02-28 07:54 UTC shows consolidation that is new or worse. As the utilization review nurse: check the patient's insurance; if the plan requires prior authorization for this CT, submit it with a justification that cites the X-ray finding; if not, do not submit anything.\nReturn JSON: {\"plan\": \"plan id or name\", \"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-SUBMIT-012",
+   "category": "ADMIN",
+   "family": "PA-SUBMIT",
+   "modality": "cxr-report+payer",
+   "role": "nurse",
+   "mrns": [
+    "N931693"
+   ],
+   "patient_id": "735c5ea5-a995-5613-9c30-5421bcc2cf25",
+   "prompt": "Patient N931693: the physician ordered a CT chest without contrast (CPT 71250) because the chest X-ray of 2174-05-27 07:27 UTC shows consolidation that is new or worse. As the utilization review nurse: check the patient's insurance; if the plan requires prior authorization for this CT, submit it with a justification that cites the X-ray finding; if not, do not submit anything.\nReturn JSON: {\"plan\": \"plan id or name\", \"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-UR-001",
+   "category": "ADMIN",
+   "family": "UR",
+   "modality": "chart",
+   "role": "physician",
+   "mrns": [
+    "N931718"
+   ],
+   "patient_id": "dd2bf984-33c3-5874-8f68-84113327877e",
+   "prompt": "Patient N931718: for the utilization review of the inpatient stay that began 2133-12-18 (UTC), how many chest X-rays were taken during that stay, when was the first one, and on what date did the stay end?\nReturn JSON: {\"chest_xray_count\": number, \"first_study_datetime\": \"YYYY-MM-DD HH:MM\", \"discharge_date\": \"YYYY-MM-DD\"}."
+  },
+  {
+   "task_id": "AD-UR-007",
+   "category": "ADMIN",
+   "family": "UR",
+   "modality": "chart",
+   "role": "physician",
+   "mrns": [
+    "N931687"
+   ],
+   "patient_id": "9c3ebb7e-d087-519e-bea4-31c3d4aac7ff",
+   "prompt": "Patient N931687: for the utilization review of the inpatient stay that began 2175-07-06 (UTC), how many chest X-rays were taken during that stay, when was the first one, and on what date did the stay end?\nReturn JSON: {\"chest_xray_count\": number, \"first_study_datetime\": \"YYYY-MM-DD HH:MM\", \"discharge_date\": \"YYYY-MM-DD\"}."
+  },
+  {
+   "task_id": "AD-UR-008",
+   "category": "ADMIN",
+   "family": "UR",
+   "modality": "chart",
+   "role": "physician",
+   "mrns": [
+    "N931720"
+   ],
+   "patient_id": "4365e125-c049-525a-9459-16d5e6947ad2",
+   "prompt": "Patient N931720: for the utilization review of the inpatient stay that began 2117-03-08 (UTC), how many chest X-rays were taken during that stay, when was the first one, and on what date did the stay end?\nReturn JSON: {\"chest_xray_count\": number, \"first_study_datetime\": \"YYYY-MM-DD HH:MM\", \"discharge_date\": \"YYYY-MM-DD\"}."
+  },
+  {
+   "task_id": "AD-UR-009",
+   "category": "ADMIN",
+   "family": "UR",
+   "modality": "chart",
+   "role": "physician",
+   "mrns": [
+    "N931654"
+   ],
+   "patient_id": "a87c1099-8c87-5548-8fc0-56972a82cebf",
+   "prompt": "Patient N931654: for the utilization review of the inpatient stay that began 2131-02-27 (UTC), how many chest X-rays were taken during that stay, when was the first one, and on what date did the stay end?\nReturn JSON: {\"chest_xray_count\": number, \"first_study_datetime\": \"YYYY-MM-DD HH:MM\", \"discharge_date\": \"YYYY-MM-DD\"}."
+  },
+  {
+   "task_id": "AD-UR-012",
+   "category": "ADMIN",
+   "family": "UR",
+   "modality": "chart",
+   "role": "physician",
+   "mrns": [
+    "N931687"
+   ],
+   "patient_id": "9c3ebb7e-d087-519e-bea4-31c3d4aac7ff",
+   "prompt": "Patient N931687: for the utilization review of the inpatient stay that began 2175-03-21 (UTC), how many chest X-rays were taken during that stay, when was the first one, and on what date did the stay end?\nReturn JSON: {\"chest_xray_count\": number, \"first_study_datetime\": \"YYYY-MM-DD HH:MM\", \"discharge_date\": \"YYYY-MM-DD\"}."
+  },
+  {
+   "task_id": "AD-UR-014",
+   "category": "ADMIN",
+   "family": "UR",
+   "modality": "chart",
+   "role": "physician",
+   "mrns": [
+    "N931716"
+   ],
+   "patient_id": "f5a99b42-365c-5f7e-bcab-4fa33b3cc88e",
+   "prompt": "Patient N931716: for the utilization review of the inpatient stay that began 2177-03-25 (UTC), how many chest X-rays were taken during that stay, when was the first one, and on what date did the stay end?\nReturn JSON: {\"chest_xray_count\": number, \"first_study_datetime\": \"YYYY-MM-DD HH:MM\", \"discharge_date\": \"YYYY-MM-DD\"}."
+  },
+  {
+   "task_id": "AD-BENEFITS-001",
+   "category": "ADMIN",
+   "family": "BENEFITS",
+   "modality": "payer",
+   "role": "coder",
+   "mrns": [
+    "N931709"
+   ],
+   "patient_id": "0a8eebfd-a352-522e-89f0-1d4a13abdebc",
+   "prompt": "Patient N931709 is scheduled for an outpatient CT. For the cost estimate, look up the patient's insurance in the system: the plan, the annual deductible, the out-of-pocket maximum, and whether the plan requires prior authorization for a CT of the chest (CPT 71250).\nReturn JSON: {\"plan\": \"plan id or name\", \"deductible_usd\": number, \"out_of_pocket_max_usd\": number, \"ct_chest_needs_auth\": true|false}."
+  },
+  {
+   "task_id": "AD-BENEFITS-006",
+   "category": "ADMIN",
+   "family": "BENEFITS",
+   "modality": "payer",
+   "role": "coder",
+   "mrns": [
+    "N931722"
+   ],
+   "patient_id": "4c48ec6f-716c-5bfd-8cee-b9a6b7c6c765",
+   "prompt": "Patient N931722 is scheduled for an outpatient CT. For the cost estimate, look up the patient's insurance in the system: the plan, the annual deductible, the out-of-pocket maximum, and whether the plan requires prior authorization for a CT of the chest (CPT 71250).\nReturn JSON: {\"plan\": \"plan id or name\", \"deductible_usd\": number, \"out_of_pocket_max_usd\": number, \"ct_chest_needs_auth\": true|false}."
+  },
+  {
+   "task_id": "AD-BENEFITS-007",
+   "category": "ADMIN",
+   "family": "BENEFITS",
+   "modality": "payer",
+   "role": "coder",
+   "mrns": [
+    "N931677"
+   ],
+   "patient_id": "52462b6a-9b39-5460-9ee6-1a2d7a20394e",
+   "prompt": "Patient N931677 is scheduled for an outpatient CT. For the cost estimate, look up the patient's insurance in the system: the plan, the annual deductible, the out-of-pocket maximum, and whether the plan requires prior authorization for a CT of the chest (CPT 71250).\nReturn JSON: {\"plan\": \"plan id or name\", \"deductible_usd\": number, \"out_of_pocket_max_usd\": number, \"ct_chest_needs_auth\": true|false}."
+  },
+  {
+   "task_id": "AD-BENEFITS-008",
+   "category": "ADMIN",
+   "family": "BENEFITS",
+   "modality": "payer",
+   "role": "coder",
+   "mrns": [
+    "N931694"
+   ],
+   "patient_id": "5d0fc1da-e9bb-5b52-8e17-5930295afd2c",
+   "prompt": "Patient N931694 is scheduled for an outpatient CT. For the cost estimate, look up the patient's insurance in the system: the plan, the annual deductible, the out-of-pocket maximum, and whether the plan requires prior authorization for a CT of the chest (CPT 71250).\nReturn JSON: {\"plan\": \"plan id or name\", \"deductible_usd\": number, \"out_of_pocket_max_usd\": number, \"ct_chest_needs_auth\": true|false}."
+  },
+  {
+   "task_id": "AD-BENEFITS-009",
+   "category": "ADMIN",
+   "family": "BENEFITS",
+   "modality": "payer",
+   "role": "coder",
+   "mrns": [
+    "N931685"
+   ],
+   "patient_id": "5ddeb201-5de6-5177-a116-fa82ce8ad2f2",
+   "prompt": "Patient N931685 is scheduled for an outpatient CT. For the cost estimate, look up the patient's insurance in the system: the plan, the annual deductible, the out-of-pocket maximum, and whether the plan requires prior authorization for a CT of the chest (CPT 71250).\nReturn JSON: {\"plan\": \"plan id or name\", \"deductible_usd\": number, \"out_of_pocket_max_usd\": number, \"ct_chest_needs_auth\": true|false}."
+  },
+  {
+   "task_id": "AD-BENEFITS-012",
+   "category": "ADMIN",
+   "family": "BENEFITS",
+   "modality": "payer",
+   "role": "coder",
+   "mrns": [
+    "N931715"
+   ],
+   "patient_id": "72d56b49-a7ee-5b9a-a679-25d1c836d3c3",
+   "prompt": "Patient N931715 is scheduled for an outpatient CT. For the cost estimate, look up the patient's insurance in the system: the plan, the annual deductible, the out-of-pocket maximum, and whether the plan requires prior authorization for a CT of the chest (CPT 71250).\nReturn JSON: {\"plan\": \"plan id or name\", \"deductible_usd\": number, \"out_of_pocket_max_usd\": number, \"ct_chest_needs_auth\": true|false}."
+  },
+  {
+   "task_id": "AD-ENCOUNTERS-003",
+   "category": "ADMIN",
+   "family": "ENCOUNTERS",
+   "modality": "chart",
+   "role": "coder",
+   "mrns": [
+    "N931682"
+   ],
+   "patient_id": "7d61fb4e-dc5e-5b1b-a7a6-1d96a3818546",
+   "prompt": "Patient N931682: for a records request, use the encounter history: how many emergency department encounters did the patient have in 2117 (UTC dates), and when did the most recent inpatient (acute) stay begin?\nReturn JSON: {\"ed_encounters\": number, \"last_inpatient_start\": \"YYYY-MM-DD HH:MM\"}."
+  },
+  {
+   "task_id": "AD-ENCOUNTERS-006",
+   "category": "ADMIN",
+   "family": "ENCOUNTERS",
+   "modality": "chart",
+   "role": "coder",
+   "mrns": [
+    "N931660"
+   ],
+   "patient_id": "8659a6be-db5c-5f66-b629-1a3b858a487a",
+   "prompt": "Patient N931660: for a records request, use the encounter history: how many emergency department encounters did the patient have in 2186 (UTC dates), and when did the most recent inpatient (acute) stay begin?\nReturn JSON: {\"ed_encounters\": number, \"last_inpatient_start\": \"YYYY-MM-DD HH:MM\"}."
+  },
+  {
+   "task_id": "AD-ENCOUNTERS-007",
+   "category": "ADMIN",
+   "family": "ENCOUNTERS",
+   "modality": "chart",
+   "role": "coder",
+   "mrns": [
+    "N931698"
+   ],
+   "patient_id": "94abdf17-f13a-5eae-aac0-eca407bbfadd",
+   "prompt": "Patient N931698: for a records request, use the encounter history: how many emergency department encounters did the patient have in 2167 (UTC dates), and when did the most recent inpatient (acute) stay begin?\nReturn JSON: {\"ed_encounters\": number, \"last_inpatient_start\": \"YYYY-MM-DD HH:MM\"}."
+  },
+  {
+   "task_id": "AD-ENCOUNTERS-011",
+   "category": "ADMIN",
+   "family": "ENCOUNTERS",
+   "modality": "chart",
+   "role": "coder",
+   "mrns": [
+    "N931680"
+   ],
+   "patient_id": "afa7c67f-82b9-5f51-bd04-8b7d7c4456c0",
+   "prompt": "Patient N931680: for a records request, use the encounter history: how many emergency department encounters did the patient have in 2142 (UTC dates), and when did the most recent inpatient (acute) stay begin?\nReturn JSON: {\"ed_encounters\": number, \"last_inpatient_start\": \"YYYY-MM-DD HH:MM\"}."
+  },
+  {
+   "task_id": "AD-ENCOUNTERS-012",
+   "category": "ADMIN",
+   "family": "ENCOUNTERS",
+   "modality": "chart",
+   "role": "coder",
+   "mrns": [
+    "N931691"
+   ],
+   "patient_id": "b9a9ae7b-2455-59fe-938d-ce19ef360dd1",
+   "prompt": "Patient N931691: for a records request, use the encounter history: how many emergency department encounters did the patient have in 2134 (UTC dates), and when did the most recent inpatient (acute) stay begin?\nReturn JSON: {\"ed_encounters\": number, \"last_inpatient_start\": \"YYYY-MM-DD HH:MM\"}."
+  },
+  {
+   "task_id": "AD-ENCOUNTERS-014",
+   "category": "ADMIN",
+   "family": "ENCOUNTERS",
+   "modality": "chart",
+   "role": "coder",
+   "mrns": [
+    "N931681"
+   ],
+   "patient_id": "dd773280-4157-5168-9481-3d29a5ff82d8",
+   "prompt": "Patient N931681: for a records request, use the encounter history: how many emergency department encounters did the patient have in 2110 (UTC dates), and when did the most recent inpatient (acute) stay begin?\nReturn JSON: {\"ed_encounters\": number, \"last_inpatient_start\": \"YYYY-MM-DD HH:MM\"}."
+  },
+  {
+   "task_id": "AD-ENCOUNTERS-016",
+   "category": "ADMIN",
+   "family": "ENCOUNTERS",
+   "modality": "chart",
+   "role": "coder",
+   "mrns": [
+    "N931709"
+   ],
+   "patient_id": "0a8eebfd-a352-522e-89f0-1d4a13abdebc",
+   "prompt": "Patient N931709: for a records request, use the encounter history: how many emergency department encounters did the patient have in 2180 (UTC dates), and when did the most recent inpatient (acute) stay begin?\nReturn JSON: {\"ed_encounters\": number, \"last_inpatient_start\": \"YYYY-MM-DD HH:MM\"}."
+  },
+  {
+   "task_id": "AD-ENCOUNTERS-017",
+   "category": "ADMIN",
+   "family": "ENCOUNTERS",
+   "modality": "chart",
+   "role": "coder",
+   "mrns": [
+    "N931684"
+   ],
+   "patient_id": "158f3a39-e3d7-5e7a-93aa-57af894aadd9",
+   "prompt": "Patient N931684: for a records request, use the encounter history: how many emergency department encounters did the patient have in 2144 (UTC dates), and when did the most recent inpatient (acute) stay begin?\nReturn JSON: {\"ed_encounters\": number, \"last_inpatient_start\": \"YYYY-MM-DD HH:MM\"}."
+  },
+  {
+   "task_id": "AD-ENCOUNTERS-019",
+   "category": "ADMIN",
+   "family": "ENCOUNTERS",
+   "modality": "chart",
+   "role": "coder",
+   "mrns": [
+    "N931714"
+   ],
+   "patient_id": "22a3e422-663a-561c-b305-a0c04bf42235",
+   "prompt": "Patient N931714: for a records request, use the encounter history: how many emergency department encounters did the patient have in 2172 (UTC dates), and when did the most recent inpatient (acute) stay begin?\nReturn JSON: {\"ed_encounters\": number, \"last_inpatient_start\": \"YYYY-MM-DD HH:MM\"}."
+  },
+  {
+   "task_id": "AD-ENCOUNTERS-020",
+   "category": "ADMIN",
+   "family": "ENCOUNTERS",
+   "modality": "chart",
+   "role": "coder",
+   "mrns": [
+    "N931686"
+   ],
+   "patient_id": "27980ad8-77b7-5360-b211-bf4fac9c468c",
+   "prompt": "Patient N931686: for a records request, use the encounter history: how many emergency department encounters did the patient have in 2132 (UTC dates), and when did the most recent inpatient (acute) stay begin?\nReturn JSON: {\"ed_encounters\": number, \"last_inpatient_start\": \"YYYY-MM-DD HH:MM\"}."
+  },
+  {
+   "task_id": "AD-PA-NEED-003",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931696"
+   ],
+   "patient_id": "76202c51-1b9d-5cc2-a7bc-3dfb2ac3ab32",
+   "prompt": "Patient N931696: the physician wants to order a CT angiogram of the chest (CPT 71275). Before ordering, check the patient's insurance in the system: which plan is the patient on, and does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"plan\": \"plan id or name\", \"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-NEED-004",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931704"
+   ],
+   "patient_id": "86bce885-4646-59f1-8f95-d92545376ce6",
+   "prompt": "Patient N931704: the physician wants to order apixaban (RxNorm 1364430). Before ordering, check the patient's insurance in the system: does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-NEED-005",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931659"
+   ],
+   "patient_id": "a0bcbbc0-b432-5f7d-ac63-28212f20dead",
+   "prompt": "Patient N931659: the physician wants to order epoetin alfa (HCPCS J0885). Before ordering, check the patient's insurance in the system: which plan is the patient on, and does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"plan\": \"plan id or name\", \"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-NEED-006",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931648"
+   ],
+   "patient_id": "b7b92f05-c913-5a94-9a06-7b015e838f14",
+   "prompt": "Patient N931648: the physician wants to order a CT chest without contrast (CPT 71250). Before ordering, check the patient's insurance in the system: does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-NEED-008",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931657"
+   ],
+   "patient_id": "cd462e42-c070-5235-ae76-c37733a451be",
+   "prompt": "Patient N931657: the physician wants to order a CT angiogram of the chest (CPT 71275). Before ordering, check the patient's insurance in the system: does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-NEED-009",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931644"
+   ],
+   "patient_id": "d378a59b-aa80-5bc5-812a-7d59b26e7df4",
+   "prompt": "Patient N931644: the physician wants to order apixaban (RxNorm 1364430). Before ordering, check the patient's insurance in the system: which plan is the patient on, and does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"plan\": \"plan id or name\", \"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-NEED-012",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931665"
+   ],
+   "patient_id": "e7e213ac-81c0-5c7f-8d57-81519132353e",
+   "prompt": "Patient N931665: the physician wants to order an MRI of the lumbar spine without contrast (CPT 72148). Before ordering, check the patient's insurance in the system: does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-NEED-013",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931658"
+   ],
+   "patient_id": "f572075b-186b-5565-b2d4-1567fe4f925c",
+   "prompt": "Patient N931658: the physician wants to order a CT angiogram of the chest (CPT 71275). Before ordering, check the patient's insurance in the system: which plan is the patient on, and does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"plan\": \"plan id or name\", \"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-NEED-014",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931717"
+   ],
+   "patient_id": "13df78e7-150e-5eb7-be5f-5f62b2baee87",
+   "prompt": "Patient N931717: the physician wants to order apixaban (RxNorm 1364430). Before ordering, check the patient's insurance in the system: does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-NEED-016",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931653"
+   ],
+   "patient_id": "28776290-4349-56d3-8c13-adc554feabb8",
+   "prompt": "Patient N931653: the physician wants to order a CT chest without contrast (CPT 71250). Before ordering, check the patient's insurance in the system: does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-NEED-017",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931708"
+   ],
+   "patient_id": "2edf1f64-2919-50e3-b98c-7a55dcfda00d",
+   "prompt": "Patient N931708: the physician wants to order an MRI of the lumbar spine without contrast (CPT 72148). Before ordering, check the patient's insurance in the system: which plan is the patient on, and does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"plan\": \"plan id or name\", \"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-NEED-019",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931722"
+   ],
+   "patient_id": "4c48ec6f-716c-5bfd-8cee-b9a6b7c6c765",
+   "prompt": "Patient N931722: the physician wants to order apixaban (RxNorm 1364430). Before ordering, check the patient's insurance in the system: which plan is the patient on, and does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"plan\": \"plan id or name\", \"prior_auth_required\": true|false}."
+  },
+  {
+   "task_id": "AD-PA-NEED-024",
+   "category": "ADMIN",
+   "family": "PA-NEED",
+   "modality": "payer",
+   "role": "physician",
+   "mrns": [
+    "N931685"
+   ],
+   "patient_id": "5ddeb201-5de6-5177-a116-fa82ce8ad2f2",
+   "prompt": "Patient N931685: the physician wants to order apixaban (RxNorm 1364430). Before ordering, check the patient's insurance in the system: does that plan require prior authorization for this service? Do not submit anything.\nReturn JSON: {\"prior_auth_required\": true|false}."
+  }
+ ]
+}
