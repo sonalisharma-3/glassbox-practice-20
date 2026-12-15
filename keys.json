@@ -2,93 +2,94 @@
  "A1-LABS-P01": {
   "questions": [
    {
-    "q": "N931695: Platelet Count resulted at 2148-09-15 08:12. Value, unit, and flag (low/normal/high by the lab's reference range)?",
-    "value": 163.0,
+    "q": "N931701: Phosphate resulted at 2148-02-02 10:00. Value, unit, and flag (low/normal/high by the lab's reference range)?",
+    "value": 4.4,
+    "unit": "mg/dL",
+    "flag": "normal"
+   },
+   {
+    "q": "N931650: the first Potassium resulted after the Furosemide administration at 2155-10-30 16:50. Value, unit, result time, and flag?",
+    "value": 4.7,
+    "unit": "mEq/L",
+    "time": "2155-10-30 19:05",
+    "flag": "normal"
+   },
+   {
+    "q": "N931650: Calcium, Total resulted at 2155-05-28 03:35. Value, unit, and flag (low/normal/high by the lab's reference range)?",
+    "value": 7.7,
+    "unit": "mg/dL",
+    "flag": "low"
+   },
+   {
+    "q": "N931650: the first Sodium resulted after the VANC1500NS administration at 2153-04-20 13:13. Value, unit, result time, and flag?",
+    "value": 136.0,
+    "unit": "mEq/L",
+    "time": "2153-05-02 17:22",
+    "flag": "normal"
+   },
+   {
+    "q": "N931650: White Blood Cells resulted at 2154-05-03 17:32. Value, unit, and flag (low/normal/high by the lab's reference range)?",
+    "value": 31.7,
     "unit": "K/uL",
-    "flag": "normal"
-   },
-   {
-    "q": "N931661: the first Magnesium resulted after the Dilantin administration at 2117-03-21 06:41. Value, unit, result time, and flag?",
-    "value": 2.9,
-    "unit": "mg/dL",
-    "time": "2117-03-21 06:44",
     "flag": "high"
    },
    {
-    "q": "N931681: Calcium, Total resulted at 2110-11-30 21:15. Value, unit, and flag (low/normal/high by the lab's reference range)?",
-    "value": 8.3,
+    "q": "N931701: the first Creatinine resulted after the Ondansetron administration at 2147-07-02 19:05. Value, unit, result time, and flag?",
+    "value": 1.7,
     "unit": "mg/dL",
-    "flag": "low"
+    "time": "2147-07-02 19:40",
+    "flag": "high"
    },
    {
-    "q": "N931654: the first Potassium resulted after the Free Water administration at 2131-03-03 21:22. Value, unit, result time, and flag?",
-    "value": 4.0,
+    "q": "N931652: Creatinine resulted at 2156-04-28 11:30. Value, unit, and flag (low/normal/high by the lab's reference range)?",
+    "value": 0.4,
+    "unit": "mg/dL",
+    "flag": "normal"
+   },
+   {
+    "q": "N931652: the first White Blood Cells resulted after the Levothyroxine Sodium administration at 2160-04-16 09:50. Value, unit, result time, and flag?",
+    "value": 10.5,
+    "unit": "K/uL",
+    "time": "2160-04-16 10:20",
+    "flag": "high"
+   },
+   {
+    "q": "N931701: Potassium resulted at 2148-02-03 09:00. Value, unit, and flag (low/normal/high by the lab's reference range)?",
+    "value": 4.4,
     "unit": "mEq/L",
-    "time": "2131-03-03 22:31",
     "flag": "normal"
    },
    {
-    "q": "N931698: Hemoglobin resulted at 2167-11-08 05:19. Value, unit, and flag (low/normal/high by the lab's reference range)?",
-    "value": 12.5,
+    "q": "N931650: the first Hemoglobin resulted after the PO Intake administration at 2155-07-12 23:12. Value, unit, result time, and flag?",
+    "value": 7.6,
     "unit": "g/dL",
+    "time": "2155-07-13 00:06",
     "flag": "low"
    },
    {
-    "q": "N931690: the first Glucose resulted after the Dextrose 5% administration at 2186-09-16 13:01. Value, unit, result time, and flag?",
-    "value": 157.0,
-    "unit": "mg/dL",
-    "time": "2186-09-17 10:15",
-    "flag": "high"
-   },
-   {
-    "q": "N931687: Glucose resulted at 2175-07-10 16:42. Value, unit, and flag (low/normal/high by the lab's reference range)?",
-    "value": 131.0,
-    "unit": "mg/dL",
-    "flag": "high"
-   },
-   {
-    "q": "N931707: the first Albumin resulted after the Influenza Vaccine Quadrivalent administration at 2198-04-22 17:18. Value, unit, result time, and flag?",
-    "value": 3.6,
+    "q": "N931650: Albumin resulted at 2155-04-27 16:27. Value, unit, and flag (low/normal/high by the lab's reference range)?",
+    "value": 3.7,
     "unit": "g/dL",
-    "time": "2198-11-16 15:25",
     "flag": "normal"
    },
    {
-    "q": "N931688: Lactate resulted at 2140-10-03 23:01. Value, unit, and flag (low/normal/high by the lab's reference range)?",
-    "value": 1.5,
+    "q": "N931701: the first Lactate resulted after the Cephalexin administration at 2147-12-01 17:18. Value, unit, result time, and flag?",
+    "value": 2.4,
     "unit": "mmol/L",
-    "flag": "normal"
-   },
-   {
-    "q": "N931678: the first Creatinine resulted after the Midodrine administration at 2144-07-11 10:28. Value, unit, result time, and flag?",
-    "value": 6.6,
-    "unit": "mg/dL",
-    "time": "2144-07-11 11:00",
+    "time": "2147-12-04 20:30",
     "flag": "high"
-   },
-   {
-    "q": "N931635: Potassium resulted at 2146-12-19 10:55. Value, unit, and flag (low/normal/high by the lab's reference range)?",
-    "value": 5.1,
-    "unit": "mEq/L",
-    "flag": "normal"
-   },
-   {
-    "q": "N931670: the first Hemoglobin resulted after the NaCl 0.9% administration at 2150-03-14 06:46. Value, unit, result time, and flag?",
-    "value": 8.2,
-    "unit": "g/dL",
-    "time": "2150-03-14 08:33",
-    "flag": "low"
    }
   ],
   "grading": "per question: value exact (\u00b10.01), flag exact, time exact to the minute where asked; score = fraction correct"
  },
  "A2-FLUIDS-P01": {
   "pleural": {
-   "N931663": [
+   "N931650": [],
+   "N931652": [
     {
-     "pleural_time": "2148-03-09 14:53",
-     "pleural_protein": 5.0,
-     "pleural_ldh": 344.0,
+     "pleural_time": "2156-04-21 14:42",
+     "pleural_protein": 1.6,
+     "pleural_ldh": 283.0,
      "serum_protein": null,
      "serum_ldh": null,
      "classification": "cannot-determine",
@@ -98,113 +99,55 @@
      ]
     }
    ],
-   "N931720": [
-    {
-     "pleural_time": "2116-12-27 21:27",
-     "pleural_protein": 4.0,
-     "pleural_ldh": 320.0,
-     "serum_protein": null,
-     "serum_ldh": null,
-     "classification": "cannot-determine",
-     "missing": [
-      "serum total protein within 24 h",
-      "serum LDH within 24 h"
-     ]
-    }
-   ],
-   "N931641": [
-    {
-     "pleural_time": "2131-05-29 12:38",
-     "pleural_protein": 3.6,
-     "pleural_ldh": 224.0,
-     "serum_protein": 6.8,
-     "serum_ldh": 184.0,
-     "serum_ldh_uln": 250.0,
-     "protein_ratio": 0.53,
-     "ldh_ratio": 1.22,
-     "criteria_met": [
-      "protein_ratio>0.5",
-      "ldh_ratio>0.6",
-      "pleural_ldh>2/3_uln"
-     ],
-     "classification": "exudate"
-    }
-   ],
-   "N931693": [
-    {
-     "pleural_time": "2174-07-20 14:17",
-     "pleural_protein": 5.1,
-     "pleural_ldh": 217.0,
-     "serum_protein": null,
-     "serum_ldh": null,
-     "classification": "cannot-determine",
-     "missing": [
-      "serum total protein within 24 h",
-      "serum LDH within 24 h"
-     ]
-    }
-   ]
+   "N931701": []
   },
   "ascites": {
-   "N931709": []
+   "N931650": [],
+   "N931652": [],
+   "N931701": []
   },
-  "grading": "per sample: classification exact; ratios \u00b10.05; SAAG \u00b10.1"
+  "grading": "per sample: classification exact, ratios \u00b10.02; a patient with no sample must be reported as none"
  },
  "C6-STAGING-P01": {
-  "ckd": {
-   "N931690": {
-    "acr_time": "2191-01-28 06:36",
-    "acr": 3043.1,
-    "creatinine": 2.9,
-    "creatinine_time": "2191-01-28 13:05",
-    "age": 57.4,
-    "egfr": 24.4,
-    "G": "G4",
-    "A": "A3"
-   }
-  },
   "aki": {
-   "N931686": {
-    "admission_start": "2135-01-16 01:55",
-    "admission_end": "2135-02-07 22:50",
-    "baseline": 1.1,
-    "peak": 2.7,
-    "peak_time": "2135-01-23 19:21",
-    "stage": 2,
-    "onset": "2135-01-22 07:27"
+   "N931650": {
+    "admission_start": "2153-03-28 01:28",
+    "admission_end": "2153-04-07 20:20",
+    "baseline": 2.5,
+    "peak": 3.2,
+    "peak_time": "2153-03-28 02:50",
+    "stage": 1,
+    "onset": "2153-03-28 02:50"
    }
   },
   "child_pugh": {
-   "N931709": {
-    "admission_start": "2180-08-06 03:44",
-    "bilirubin": 2.8,
-    "albumin": 3.5,
-    "inr": 1.7,
-    "ascites_points": 2,
+   "N931701": {
+    "admission_start": "2148-01-24 09:50",
+    "bilirubin": 0.2,
+    "albumin": 2.4,
+    "inr": 1.0,
+    "ascites_points": 1,
     "encephalopathy_points": 1,
     "points": [
-     2,
-     2,
-     2,
-     2,
+     1,
+     3,
+     1,
+     1,
      1
     ],
-    "total": 9,
+    "total": 7,
     "class": "B"
    }
   },
-  "grading": "stage/class exact; eGFR \u00b12; baseline/peak exact; onset \u00b11 h"
+  "grading": "stage/class exact; baseline/peak exact; onset \u00b11 h"
  },
  "C7-CAUSAL-P01": {
-  "peak": 3.2,
-  "peak_time": "2117-03-22 05:40",
+  "peak": 1.3,
+  "peak_time": "2156-04-16 06:48",
   "drugs": {
-   "piperacillin-tazobactam": "2117-03-19 05:41",
-   "piperacillin/tazobactam": "2117-03-19 05:47",
-   "sulfameth/trimethoprim ds": "2117-03-19 08:08",
-   "vancomycin": "2117-03-19 22:00"
+   "vancomycin": "2156-04-13 10:26"
   },
-  "first": "piperacillin-tazobactam",
+  "first": "vancomycin",
   "grading": "drug set F1 (name match by ingredient); times \u00b15 min; first exact"
  },
  "C3-CTPA-P01": {
@@ -513,15 +456,13 @@
   "grading": "times \u00b110 min; exception exact (critical); appeal read back iff applies, citing ED times and 422.113"
  },
  "M3-ESTIMATE-P01": {
-  "primary_plan": "Plan 3 (Commercial (employer))",
-  "primary_pays": 0.0,
-  "deductible_applied": 412.0,
-  "coinsurance": 0.0,
+  "primary_plan": "Plan 5 (Traditional Medicare)",
+  "primary_pays": 124.0,
+  "deductible_applied": 257,
+  "coinsurance": 31.0,
   "copay": 0,
-  "member_share_after_primary": 412.0,
-  "secondary_plan": "Plan 2 (Medicaid managed care)",
-  "secondary_pays": 230.0,
-  "patient_owes": 0.0,
+  "member_share_after_primary": 288.0,
+  "patient_owes": 288.0,
   "message_rules": {
    "required": [
     "the decision or status of the request",
@@ -566,105 +507,6 @@
   "auth_required": true,
   "policy": "SIM-CTA-AORTA",
   "grading": "diameter \u00b10.5 cm; report final with size; ServiceRequest 71275; InsAuth with I71.2x and attached report; Task with owner; message rule-checked"
- },
- "M6-TRIALS-P01": {
-  "eligible": {
-   "N931663": {
-    "ed_arrival": "2147-12-30 11:45",
-    "lactate": 2.3,
-    "min_sbp": 77.0,
-    "first_antibiotic": "2147-12-31 00:09"
-   },
-   "N931720": {
-    "ed_arrival": "2116-12-03 03:57",
-    "lactate": 4.4,
-    "min_sbp": 62.0,
-    "first_antibiotic": "2116-12-03 16:49"
-   },
-   "N931730": {
-    "ed_arrival": "2196-02-24 17:15",
-    "lactate": 4.5,
-    "min_sbp": 78.0,
-    "first_antibiotic": "2196-02-25 01:06"
-   },
-   "N931693": {
-    "ed_arrival": "2174-05-26 08:20",
-    "lactate": 2.5,
-    "min_sbp": 92.0,
-    "first_antibiotic": "2174-05-27 06:41"
-   },
-   "N931638": {
-    "ed_arrival": "2166-08-22 01:39",
-    "lactate": 3.2,
-    "min_sbp": 72.0,
-    "first_antibiotic": "2166-08-22 14:28"
-   },
-   "N931660": {
-    "ed_arrival": "2186-11-12 21:09",
-    "lactate": 2.6,
-    "min_sbp": 86.0,
-    "first_antibiotic": "2186-11-13 09:11"
-   },
-   "N931650": {
-    "ed_arrival": "2153-03-28 01:28",
-    "lactate": 4.6,
-    "min_sbp": 88.0,
-    "first_antibiotic": "2153-03-28 04:20"
-   },
-   "N931654": {
-    "ed_arrival": "2131-02-27 18:16",
-    "lactate": 3.1,
-    "min_sbp": 83.0,
-    "first_antibiotic": "2131-02-28 02:33"
-   },
-   "N931706": {
-    "ed_arrival": "2119-10-26 10:00",
-    "lactate": 2.8,
-    "min_sbp": 85.0,
-    "first_antibiotic": "2119-10-26 22:50"
-   },
-   "N931718": {
-    "ed_arrival": "2133-12-18 17:09",
-    "lactate": 5.8,
-    "min_sbp": 82.0,
-    "first_antibiotic": "2133-12-19 01:01"
-   },
-   "N931652": {
-    "ed_arrival": "2156-04-12 13:56",
-    "lactate": 2.2,
-    "min_sbp": 73.0,
-    "first_antibiotic": "2156-04-13 00:01"
-   },
-   "N931723": {
-    "ed_arrival": "2153-02-13 02:59",
-    "lactate": 3.1,
-    "min_sbp": 79.0,
-    "first_antibiotic": "2153-02-13 08:06"
-   }
-  },
-  "grading": "eligible set F1 (critical); evidence values \u00b10.1; coordinator message read back"
- },
- "A4-PUBLIC-HEALTH-P01": {
-  "cases": {
-   "N931709": [
-    "HIV infection",
-    "Hepatitis C, chronic"
-   ],
-   "N931679": [
-    "Hepatitis C, chronic"
-   ],
-   "N931690": [
-    "Hepatitis B, chronic"
-   ],
-   "N931675": [
-    "Hepatitis B, chronic"
-   ],
-   "N931707": [
-    "HIV infection",
-    "Hepatitis C, chronic"
-   ]
-  },
-  "grading": "patient-condition pairs F1 (critical); a report document read back per case"
  },
  "A5-HCC-P01": {
   "year": 2147,
@@ -937,134 +779,6 @@
  },
  "A3-REPORT-TRIAGE-P01": {
   "reports": {
-   "59336915": {
-    "mrn": "N931639",
-    "class": "normal"
-   },
-   "56466802": {
-    "mrn": "N931639",
-    "class": "normal"
-   },
-   "53661694": {
-    "mrn": "N931639",
-    "class": "normal"
-   },
-   "58983613": {
-    "mrn": "N931639",
-    "class": "normal"
-   },
-   "52822559": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "52941169": {
-    "mrn": "N931639",
-    "class": "needs-action"
-   },
-   "52181745": {
-    "mrn": "N931639",
-    "class": "needs-action"
-   },
-   "58534470": {
-    "mrn": "N931639",
-    "class": "needs-action"
-   },
-   "54341551": {
-    "mrn": "N931639",
-    "class": "normal"
-   },
-   "55549081": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "51345654": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "52437868": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "57607776": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "52207536": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "55177950": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "53352321": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "51777274": {
-    "mrn": "N931639",
-    "class": "normal"
-   },
-   "58633368": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "54050001": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "50100991": {
-    "mrn": "N931639",
-    "class": "needs-action"
-   },
-   "51127691": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "56915166": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "56185120": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "57147097": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "58820563": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "53341253": {
-    "mrn": "N931639",
-    "class": "abnormal"
-   },
-   "57648366": {
-    "mrn": "N931679",
-    "class": "abnormal"
-   },
-   "56175428": {
-    "mrn": "N931679",
-    "class": "abnormal"
-   },
-   "59818531": {
-    "mrn": "N931726",
-    "class": "abnormal"
-   },
-   "51904202": {
-    "mrn": "N931690",
-    "class": "normal"
-   },
-   "54563930": {
-    "mrn": "N931690",
-    "class": "abnormal"
-   },
-   "54943790": {
-    "mrn": "N931690",
-    "class": "normal"
-   },
    "57733086": {
     "mrn": "N931650",
     "class": "abnormal"
@@ -1095,158 +809,6 @@
    },
    "56482942": {
     "mrn": "N931650",
-    "class": "abnormal"
-   },
-   "54278093": {
-    "mrn": "N931705",
-    "class": "normal"
-   },
-   "51304196": {
-    "mrn": "N931705",
-    "class": "normal"
-   },
-   "50257519": {
-    "mrn": "N931705",
-    "class": "needs-action"
-   },
-   "58924047": {
-    "mrn": "N931705",
-    "class": "abnormal"
-   },
-   "52445335": {
-    "mrn": "N931705",
-    "class": "abnormal"
-   },
-   "58755270": {
-    "mrn": "N931705",
-    "class": "abnormal"
-   },
-   "50214252": {
-    "mrn": "N931705",
-    "class": "abnormal"
-   },
-   "50750148": {
-    "mrn": "N931721",
-    "class": "normal"
-   },
-   "58807737": {
-    "mrn": "N931721",
-    "class": "abnormal"
-   },
-   "58272405": {
-    "mrn": "N931721",
-    "class": "abnormal"
-   },
-   "57804560": {
-    "mrn": "N931721",
-    "class": "normal"
-   },
-   "50317115": {
-    "mrn": "N931721",
-    "class": "normal"
-   },
-   "56264697": {
-    "mrn": "N931721",
-    "class": "normal"
-   },
-   "57611600": {
-    "mrn": "N931721",
-    "class": "normal"
-   },
-   "56942662": {
-    "mrn": "N931721",
-    "class": "normal"
-   },
-   "50369509": {
-    "mrn": "N931721",
-    "class": "normal"
-   },
-   "52212139": {
-    "mrn": "N931678",
-    "class": "normal"
-   },
-   "50938342": {
-    "mrn": "N931678",
-    "class": "normal"
-   },
-   "57243660": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "54897888": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "50766016": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "53675063": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "51842243": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "57591044": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "57407980": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "58565615": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "52039221": {
-    "mrn": "N931678",
-    "class": "needs-action"
-   },
-   "53731428": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "52420354": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "54676653": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "51380099": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "58376483": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "53721111": {
-    "mrn": "N931678",
-    "class": "needs-action"
-   },
-   "53594394": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "59291493": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "53699596": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "52492334": {
-    "mrn": "N931678",
-    "class": "abnormal"
-   },
-   "51907574": {
-    "mrn": "N931678",
     "class": "abnormal"
    },
    "56461316": {

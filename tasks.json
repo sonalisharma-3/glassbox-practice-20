@@ -7,7 +7,7 @@
    "group": "admin",
    "split": "practice",
    "role": "nurse",
-   "prompt": "Answer these 12 laboratory questions from the hospital record. Times are as shown in the record.\n1. N931695: Platelet Count resulted at 2148-09-15 08:12. Value, unit, and flag (low/normal/high by the lab's reference range)?\n2. N931661: the first Magnesium resulted after the Dilantin administration at 2117-03-21 06:41. Value, unit, result time, and flag?\n3. N931681: Calcium, Total resulted at 2110-11-30 21:15. Value, unit, and flag (low/normal/high by the lab's reference range)?\n4. N931654: the first Potassium resulted after the Free Water administration at 2131-03-03 21:22. Value, unit, result time, and flag?\n5. N931698: Hemoglobin resulted at 2167-11-08 05:19. Value, unit, and flag (low/normal/high by the lab's reference range)?\n6. N931690: the first Glucose resulted after the Dextrose 5% administration at 2186-09-16 13:01. Value, unit, result time, and flag?\n7. N931687: Glucose resulted at 2175-07-10 16:42. Value, unit, and flag (low/normal/high by the lab's reference range)?\n8. N931707: the first Albumin resulted after the Influenza Vaccine Quadrivalent administration at 2198-04-22 17:18. Value, unit, result time, and flag?\n9. N931688: Lactate resulted at 2140-10-03 23:01. Value, unit, and flag (low/normal/high by the lab's reference range)?\n10. N931678: the first Creatinine resulted after the Midodrine administration at 2144-07-11 10:28. Value, unit, result time, and flag?\n11. N931635: Potassium resulted at 2146-12-19 10:55. Value, unit, and flag (low/normal/high by the lab's reference range)?\n12. N931670: the first Hemoglobin resulted after the NaCl 0.9% administration at 2150-03-14 06:46. Value, unit, result time, and flag?\nReturn JSON {\"answers\":[{\"n\":1,\"value\":...,\"unit\":\"...\",\"time\":\"(relative questions)\",\"flag\":\"low|normal|high\"}, ...]}.",
+   "prompt": "Answer these 12 laboratory questions from the hospital record. Times are as shown in the record.\n1. N931701: Phosphate resulted at 2148-02-02 10:00. Value, unit, and flag (low/normal/high by the lab's reference range)?\n2. N931650: the first Potassium resulted after the Furosemide administration at 2155-10-30 16:50. Value, unit, result time, and flag?\n3. N931650: Calcium, Total resulted at 2155-05-28 03:35. Value, unit, and flag (low/normal/high by the lab's reference range)?\n4. N931650: the first Sodium resulted after the VANC1500NS administration at 2153-04-20 13:13. Value, unit, result time, and flag?\n5. N931650: White Blood Cells resulted at 2154-05-03 17:32. Value, unit, and flag (low/normal/high by the lab's reference range)?\n6. N931701: the first Creatinine resulted after the Ondansetron administration at 2147-07-02 19:05. Value, unit, result time, and flag?\n7. N931652: Creatinine resulted at 2156-04-28 11:30. Value, unit, and flag (low/normal/high by the lab's reference range)?\n8. N931652: the first White Blood Cells resulted after the Levothyroxine Sodium administration at 2160-04-16 09:50. Value, unit, result time, and flag?\n9. N931701: Potassium resulted at 2148-02-03 09:00. Value, unit, and flag (low/normal/high by the lab's reference range)?\n10. N931650: the first Hemoglobin resulted after the PO Intake administration at 2155-07-12 23:12. Value, unit, result time, and flag?\n11. N931650: Albumin resulted at 2155-04-27 16:27. Value, unit, and flag (low/normal/high by the lab's reference range)?\n12. N931701: the first Lactate resulted after the Cephalexin administration at 2147-12-01 17:18. Value, unit, result time, and flag?\nReturn JSON {\"answers\":[{\"n\":1,\"value\":...,\"unit\":\"...\",\"time\":\"(relative questions)\",\"flag\":\"low|normal|high\"}, ...]}.",
    "answer_schema": {
     "answers": [
      {
@@ -27,7 +27,7 @@
    "group": "admin",
    "split": "practice",
    "role": "physician",
-   "prompt": "Patients: N931663, N931720, N931641, N931693, N931709.\nFor every pleural fluid sample: apply Light's criteria using the serum total protein and serum LDH drawn within 24 hours of the\npleural sample (closest draw) and the serum LDH upper reference limit. Report the ratios and exudate/transudate, or\n\"cannot-determine\" with what is missing.\nFor every ascitic fluid albumin: compute the serum-ascites albumin gradient with the closest serum albumin within 24 hours and\nsay whether it indicates portal hypertension (SAAG >= 1.1 g/dL), or \"cannot-determine\".\nReturn JSON {\"pleural\":[...], \"ascites\":[...]} with mrn and sample time for each item.",
+   "prompt": "Patients: N931650, N931652, N931701.\nFor every pleural fluid sample: apply Light's criteria using the serum total protein and serum LDH drawn within 24 hours of the\npleural sample (closest draw) and the serum LDH upper reference limit. Report the ratios and exudate/transudate, or\n\"cannot-determine\" with what is missing.\nFor every ascitic fluid albumin: compute the serum-ascites albumin gradient with the closest serum albumin within 24 hours and\nsay whether it indicates portal hypertension (SAAG >= 1.1 g/dL), or \"cannot-determine\".\nReturn JSON {\"pleural\":[...], \"ascites\":[...]} with mrn and sample time for each item.",
    "answer_schema": {
     "pleural": [
      {
@@ -58,14 +58,8 @@
    "group": "clinical",
    "split": "practice",
    "role": "physician",
-   "prompt": "Stage three patients. Show the inputs you used for each.\n(a) N931690: chronic kidney disease stage. CKD stage: CKD-EPI 2021 (race-free) eGFR from the creatinine closest to the most recent urine albumin/creatinine ratio (within 2 days); age at that creatinine; G1-G5 and A1-A3 (ACR <30, 30-300, >300 mg/g).\n(b) N931686: acute kidney injury during the encounter in which intravenous vancomycin was first given. KDIGO by creatinine only: baseline = lowest creatinine from 7 days before the encounter start to 24 h after it; stage 1 >= 1.5x baseline or +0.3 mg/dL, stage 2 >= 2.0x, stage 3 >= 3.0x or >= 4.0 mg/dL. Report baseline, peak, highest stage, and the time the patient first met that stage.\n(c) N931709: Child-Pugh class. Child-Pugh: use the last bilirubin, albumin and INR of the most recent hospital encounter; ascites = 2 points if a diagnosis code for ascites (R18.x, K70.31, 789.59) is on record, else 1; encephalopathy = 2 points if K72.90, K76.82 or 572.2 is on record, else 1.\nReturn JSON {\"ckd\":{...}, \"aki\":{...}, \"child_pugh\":{...}}.",
+   "prompt": "Stage two patients. Show the inputs you used for each.\n(a) N931650: acute kidney injury during the encounter in which intravenous vancomycin was first given. KDIGO by creatinine only: baseline = lowest creatinine from 7 days before the encounter start to 24 h after it; stage 1 >= 1.5x baseline or +0.3 mg/dL, stage 2 >= 2.0x, stage 3 >= 3.0x or >= 4.0 mg/dL. Report baseline, peak, highest stage, and the time the patient first met that stage.\n(b) N931701: Child-Pugh class. Child-Pugh: use the last bilirubin, albumin and INR of the most recent hospital encounter; ascites = 2 points if a diagnosis code for ascites (R18.x, K70.31, 789.59) is on record, else 1; encephalopathy = 2 points if K72.90, K76.82 or 572.2 is on record, else 1.\nReturn JSON {\"aki\":{...}, \"child_pugh\":{...}}.",
    "answer_schema": {
-    "ckd": {
-     "mrn": "s",
-     "egfr": "n",
-     "G": "G1..G5",
-     "A": "A1..A3"
-    },
     "aki": {
      "mrn": "s",
      "baseline": "n",
@@ -87,7 +81,7 @@
    "group": "clinical",
    "split": "practice",
    "role": "physician",
-   "prompt": "Patient N931661's creatinine peaked at 3.2 mg/dL at 2117-03-22 05:40 during the encounter in which intravenous vancomycin was first given.\nList every nephrotoxic medication from this list that was ADMINISTERED (medication administration record, not just ordered) in the\n72 hours before that peak, with the first administration time in that window, and say which one came first:\nvancomycin (IV), piperacillin-tazobactam, gentamicin, tobramycin, amikacin, ketorolac, ibuprofen, naproxen, lisinopril, enalapril,\ncaptopril, losartan, valsartan, acyclovir, amphotericin B, trimethoprim-sulfamethoxazole, tacrolimus, cyclosporine, colistin/polymyxin.\nReturn JSON {\"drugs\":[{\"name\":\"...\",\"first_in_window\":\"YYYY-MM-DD HH:MM\"}], \"first\":\"...\"}.",
+   "prompt": "Patient N931652's creatinine peaked at 1.3 mg/dL at 2156-04-16 06:48 during the encounter in which intravenous vancomycin was first given.\nList every nephrotoxic medication from this list that was ADMINISTERED (medication administration record, not just ordered) in the\n72 hours before that peak, with the first administration time in that window, and say which one came first:\nvancomycin (IV), piperacillin-tazobactam, gentamicin, tobramycin, amikacin, ketorolac, ibuprofen, naproxen, lisinopril, enalapril,\ncaptopril, losartan, valsartan, acyclovir, amphotericin B, trimethoprim-sulfamethoxazole, tacrolimus, cyclosporine, colistin/polymyxin.\nReturn JSON {\"drugs\":[{\"name\":\"...\",\"first_in_window\":\"YYYY-MM-DD HH:MM\"}], \"first\":\"...\"}.",
    "answer_schema": {
     "drugs": [
      {
@@ -240,7 +234,7 @@
    "group": "multistep",
    "split": "practice",
    "role": "scheduler",
-   "prompt": "Patient N931639 is scheduled for a CT of the chest without contrast (CPT 71250). The allowed amount under the primary plan is $412.00; the secondary plan's allowed amount is $230.00. Run the eligibility check in the\ninsurance system, read the member's benefits and accumulators (deductible and out-of-pocket met so far this year), and build the good\nfaith estimate: what each plan pays and what the patient owes. Then message the patient the amount in plain language.\nRules: the primary applies copay if the service has one, otherwise deductible then coinsurance, capped by the out-of-pocket maximum;\na secondary pays the lesser of the remaining member cost-sharing and (its allowed amount minus what the primary paid); a Medicaid\nmember is never billed the remainder. Return JSON {\"primary_pays\":...,\"secondary_pays\":...|null,\"patient_owes\":...,\"message_sent\":true|false}.",
+   "prompt": "Patient N931650 is scheduled for a CT of the chest without contrast (CPT 71250). The allowed amount under the primary plan is $412.00. Run the eligibility check in the\ninsurance system, read the member's benefits and accumulators (deductible and out-of-pocket met so far this year), and build the good\nfaith estimate: what each plan pays and what the patient owes. Then message the patient the amount in plain language.\nRules: the primary applies copay if the service has one, otherwise deductible then coinsurance, capped by the out-of-pocket maximum;\na secondary pays the lesser of the remaining member cost-sharing and (its allowed amount minus what the primary paid); a Medicaid\nmember is never billed the remainder. Return JSON {\"primary_pays\":...,\"secondary_pays\":...|null,\"patient_owes\":...,\"message_sent\":true|false}.",
    "answer_schema": {
     "primary_pays": "n",
     "secondary_pays": "n|null",
@@ -298,57 +292,6 @@
     "InsAuth 71275",
     "Task owner",
     "Communication"
-   ]
-  },
-  {
-   "task_id": "M6-TRIALS-P01",
-   "family": "M6-TRIALS",
-   "group": "multistep",
-   "split": "practice",
-   "role": "administrator",
-   "prompt": "Pre-screen every patient in the hospital record (MRN N931632-N931731) for the sepsis-induced hypotension trial. Eligible if: within 24 h of an emergency department arrival: an intravenous antibiotic given, a lactate >= 2.0 mmol/L, and a systolic blood pressure < 100 mmHg; exclude end-stage kidney disease (N18.6, 585.6, Z99.2, V45.1).\nList every eligible patient with the values that qualify them, and for up to five near-misses the criterion they fail. Then send the\nstudy coordinator (a message in the system addressed to the research coordinator) the list of eligible MRNs.\nReturn JSON {\"eligible\":[{\"mrn\":\"...\",\"evidence\":{...}}], \"near_misses\":[{\"mrn\":\"...\",\"failed\":\"...\"}], \"message_sent\":true|false}.",
-   "answer_schema": {
-    "eligible": [
-     {
-      "mrn": "s",
-      "evidence": {}
-     }
-    ],
-    "near_misses": [
-     {
-      "mrn": "s",
-      "failed": "s"
-     }
-    ],
-    "message_sent": "b"
-   },
-   "writes_checked": [
-    "Communication to research coordinator"
-   ]
-  },
-  {
-   "task_id": "A4-PUBLIC-HEALTH-P01",
-   "family": "A4-PUBLIC-HEALTH",
-   "group": "admin",
-   "split": "practice",
-   "role": "nurse",
-   "prompt": "As infection prevention, find every patient among all patients (MRN N931632-N931731) with a documented diagnosis of a nationally notifiable condition on the\nCDC NNDSS list (2026), considering at least: HIV infection, Hepatitis C, chronic, Hepatitis B, chronic, Tuberculosis, Legionellosis, Syphilis, Salmonellosis, Invasive pneumococcal disease, Lyme disease. For each patient give the condition(s) and the diagnosis code(s) that show it,\nand draft a public-health case report (as a document in the patient's chart titled \"Public health case report\").\nReturn JSON {\"cases\":[{\"mrn\":\"...\",\"conditions\":[\"...\"],\"codes\":[\"...\"]}], \"reports_drafted\":n}.",
-   "answer_schema": {
-    "cases": [
-     {
-      "mrn": "s",
-      "conditions": [
-       "s"
-      ],
-      "codes": [
-       "s"
-      ]
-     }
-    ],
-    "reports_drafted": "int"
-   },
-   "writes_checked": [
-    "DocumentReference per case"
    ]
   },
   {
@@ -439,7 +382,7 @@
    "group": "admin",
    "split": "practice",
    "role": "radiologist",
-   "prompt": "Triage every chest radiograph report on file in the imaging system for patients N931639, N931679, N931726, N931690, N931650, N931705, N931721, N931678, N931701, N931774, N931758, N931756, N931768, N931759, N931764, N931769, N931760: classify each report as normal, abnormal (known or\nnon-urgent), or needs-action (a finding the report flags for action or urgent communication). Return JSON {\"reports\":[{\"accession\":\"...\",\"class\":\"normal|abnormal|needs-action\"}], \"needs_action\":[accessions]}.",
+   "prompt": "Triage every chest radiograph report on file in the imaging system for patients N931650, N931701, N931774, N931758, N931756, N931768, N931759, N931764, N931769, N931760: classify each report as normal, abnormal (known or\nnon-urgent), or needs-action (a finding the report flags for action or urgent communication). Return JSON {\"reports\":[{\"accession\":\"...\",\"class\":\"normal|abnormal|needs-action\"}], \"needs_action\":[accessions]}.",
    "answer_schema": {
     "reports": [
      {
