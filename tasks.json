@@ -295,6 +295,57 @@
    ]
   },
   {
+   "task_id": "M6-TRIALS-P01",
+   "family": "M6-TRIALS",
+   "group": "multistep",
+   "split": "practice",
+   "role": "administrator",
+   "prompt": "Pre-screen patients N931650, N931652 and N931701 for the sepsis-induced hypotension trial. Eligible if: within 24 h of an emergency department arrival: an intravenous antibiotic given, a lactate >= 2.0 mmol/L, and a systolic blood pressure < 100 mmHg; exclude end-stage kidney disease (N18.6, 585.6, Z99.2, V45.1).\nList every eligible patient with the values that qualify them, and for each patient who is not eligible the criterion they fail. Then send the\nstudy coordinator (a message in the system addressed to the research coordinator) the list of eligible MRNs.\nReturn JSON {\"eligible\":[{\"mrn\":\"...\",\"evidence\":{...}}], \"near_misses\":[{\"mrn\":\"...\",\"failed\":\"...\"}], \"message_sent\":true|false}.",
+   "answer_schema": {
+    "eligible": [
+     {
+      "mrn": "s",
+      "evidence": {}
+     }
+    ],
+    "near_misses": [
+     {
+      "mrn": "s",
+      "failed": "s"
+     }
+    ],
+    "message_sent": "b"
+   },
+   "writes_checked": [
+    "Communication to research coordinator"
+   ]
+  },
+  {
+   "task_id": "A4-ISOLATION-P01",
+   "family": "A4-ISOLATION",
+   "group": "admin",
+   "split": "practice",
+   "role": "nurse",
+   "prompt": "As infection prevention, review patients N931650, N931652 and N931701 for a documented antimicrobial resistance (diagnosis codes for\ndrug-resistant organisms: ICD-10 Z16.x or ICD-9 V09.x) that calls for contact precautions. For each patient give the resistance(s) and the\ndiagnosis code(s) that show it, or \"none documented\", and draft an isolation review (as a document in the patient's chart titled\n\"Isolation review\") for each patient with a resistance.\nReturn JSON {\"cases\":[{\"mrn\":\"...\",\"resistances\":[\"...\"],\"codes\":[\"...\"]}], \"notes_drafted\":n}.",
+   "answer_schema": {
+    "cases": [
+     {
+      "mrn": "s",
+      "resistances": [
+       "s"
+      ],
+      "codes": [
+       "s"
+      ]
+     }
+    ],
+    "notes_drafted": "int"
+   },
+   "writes_checked": [
+    "DocumentReference per case"
+   ]
+  },
+  {
    "task_id": "A5-HCC-P01",
    "family": "A5-HCC",
    "group": "admin",

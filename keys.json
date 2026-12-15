@@ -508,6 +508,50 @@
   "policy": "SIM-CTA-AORTA",
   "grading": "diameter \u00b10.5 cm; report final with size; ServiceRequest 71275; InsAuth with I71.2x and attached report; Task with owner; message rule-checked"
  },
+ "M6-TRIALS-P01": {
+  "eligible": {
+   "N931650": {
+    "ed_arrival": "2153-03-28 01:28",
+    "lactate": 4.6,
+    "min_sbp": 88.0,
+    "first_antibiotic": "2153-03-28 04:20"
+   },
+   "N931652": {
+    "ed_arrival": "2156-04-12 13:56",
+    "lactate": 2.2,
+    "min_sbp": 73.0,
+    "first_antibiotic": "2156-04-13 00:01"
+   }
+  },
+  "not_eligible": [
+   "N931701"
+  ],
+  "grading": "eligible set F1 (critical); evidence values \u00b10.1; coordinator message read back"
+ },
+ "A4-ISOLATION-P01": {
+  "cases": {
+   "N931650": [
+    [
+     "Z1611",
+     "Resistance to penicillins"
+    ]
+   ],
+   "N931701": [
+    [
+     "Z1621",
+     "Resistance to vancomycin"
+    ],
+    [
+     "Z1623",
+     "Resistance to quinolones and fluoroquinolones"
+    ]
+   ]
+  },
+  "none": [
+   "N931652"
+  ],
+  "grading": "patient-code pairs F1 (critical); N931652 must be reported as none; one Isolation review document read back per case (2)"
+ },
  "A5-HCC-P01": {
   "year": 2147,
   "hccs": {
