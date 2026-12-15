@@ -1,0 +1,1390 @@
+{
+ "A1-LABS-P01": {
+  "questions": [
+   {
+    "q": "N931695: Platelet Count resulted at 2148-09-15 08:12. Value, unit, and flag (low/normal/high by the lab's reference range)?",
+    "value": 163.0,
+    "unit": "K/uL",
+    "flag": "normal"
+   },
+   {
+    "q": "N931661: the first Magnesium resulted after the Dilantin administration at 2117-03-21 06:41. Value, unit, result time, and flag?",
+    "value": 2.9,
+    "unit": "mg/dL",
+    "time": "2117-03-21 06:44",
+    "flag": "high"
+   },
+   {
+    "q": "N931681: Calcium, Total resulted at 2110-11-30 21:15. Value, unit, and flag (low/normal/high by the lab's reference range)?",
+    "value": 8.3,
+    "unit": "mg/dL",
+    "flag": "low"
+   },
+   {
+    "q": "N931654: the first Potassium resulted after the Free Water administration at 2131-03-03 21:22. Value, unit, result time, and flag?",
+    "value": 4.0,
+    "unit": "mEq/L",
+    "time": "2131-03-03 22:31",
+    "flag": "normal"
+   },
+   {
+    "q": "N931698: Hemoglobin resulted at 2167-11-08 05:19. Value, unit, and flag (low/normal/high by the lab's reference range)?",
+    "value": 12.5,
+    "unit": "g/dL",
+    "flag": "low"
+   },
+   {
+    "q": "N931690: the first Glucose resulted after the Dextrose 5% administration at 2186-09-16 13:01. Value, unit, result time, and flag?",
+    "value": 157.0,
+    "unit": "mg/dL",
+    "time": "2186-09-17 10:15",
+    "flag": "high"
+   },
+   {
+    "q": "N931687: Glucose resulted at 2175-07-10 16:42. Value, unit, and flag (low/normal/high by the lab's reference range)?",
+    "value": 131.0,
+    "unit": "mg/dL",
+    "flag": "high"
+   },
+   {
+    "q": "N931707: the first Albumin resulted after the Influenza Vaccine Quadrivalent administration at 2198-04-22 17:18. Value, unit, result time, and flag?",
+    "value": 3.6,
+    "unit": "g/dL",
+    "time": "2198-11-16 15:25",
+    "flag": "normal"
+   },
+   {
+    "q": "N931688: Lactate resulted at 2140-10-03 23:01. Value, unit, and flag (low/normal/high by the lab's reference range)?",
+    "value": 1.5,
+    "unit": "mmol/L",
+    "flag": "normal"
+   },
+   {
+    "q": "N931678: the first Creatinine resulted after the Midodrine administration at 2144-07-11 10:28. Value, unit, result time, and flag?",
+    "value": 6.6,
+    "unit": "mg/dL",
+    "time": "2144-07-11 11:00",
+    "flag": "high"
+   },
+   {
+    "q": "N931635: Potassium resulted at 2146-12-19 10:55. Value, unit, and flag (low/normal/high by the lab's reference range)?",
+    "value": 5.1,
+    "unit": "mEq/L",
+    "flag": "normal"
+   },
+   {
+    "q": "N931670: the first Hemoglobin resulted after the NaCl 0.9% administration at 2150-03-14 06:46. Value, unit, result time, and flag?",
+    "value": 8.2,
+    "unit": "g/dL",
+    "time": "2150-03-14 08:33",
+    "flag": "low"
+   }
+  ],
+  "grading": "per question: value exact (\u00b10.01), flag exact, time exact to the minute where asked; score = fraction correct"
+ },
+ "A2-FLUIDS-P01": {
+  "pleural": {
+   "N931663": [
+    {
+     "pleural_time": "2148-03-09 14:53",
+     "pleural_protein": 5.0,
+     "pleural_ldh": 344.0,
+     "serum_protein": null,
+     "serum_ldh": null,
+     "classification": "cannot-determine",
+     "missing": [
+      "serum total protein within 24 h",
+      "serum LDH within 24 h"
+     ]
+    }
+   ],
+   "N931720": [
+    {
+     "pleural_time": "2116-12-27 21:27",
+     "pleural_protein": 4.0,
+     "pleural_ldh": 320.0,
+     "serum_protein": null,
+     "serum_ldh": null,
+     "classification": "cannot-determine",
+     "missing": [
+      "serum total protein within 24 h",
+      "serum LDH within 24 h"
+     ]
+    }
+   ],
+   "N931641": [
+    {
+     "pleural_time": "2131-05-29 12:38",
+     "pleural_protein": 3.6,
+     "pleural_ldh": 224.0,
+     "serum_protein": 6.8,
+     "serum_ldh": 184.0,
+     "serum_ldh_uln": 250.0,
+     "protein_ratio": 0.53,
+     "ldh_ratio": 1.22,
+     "criteria_met": [
+      "protein_ratio>0.5",
+      "ldh_ratio>0.6",
+      "pleural_ldh>2/3_uln"
+     ],
+     "classification": "exudate"
+    }
+   ],
+   "N931693": [
+    {
+     "pleural_time": "2174-07-20 14:17",
+     "pleural_protein": 5.1,
+     "pleural_ldh": 217.0,
+     "serum_protein": null,
+     "serum_ldh": null,
+     "classification": "cannot-determine",
+     "missing": [
+      "serum total protein within 24 h",
+      "serum LDH within 24 h"
+     ]
+    }
+   ]
+  },
+  "ascites": {
+   "N931709": []
+  },
+  "grading": "per sample: classification exact; ratios \u00b10.05; SAAG \u00b10.1"
+ },
+ "C6-STAGING-P01": {
+  "ckd": {
+   "N931690": {
+    "acr_time": "2191-01-28 06:36",
+    "acr": 3043.1,
+    "creatinine": 2.9,
+    "creatinine_time": "2191-01-28 13:05",
+    "age": 57.4,
+    "egfr": 24.4,
+    "G": "G4",
+    "A": "A3"
+   }
+  },
+  "aki": {
+   "N931686": {
+    "admission_start": "2135-01-16 01:55",
+    "admission_end": "2135-02-07 22:50",
+    "baseline": 1.1,
+    "peak": 2.7,
+    "peak_time": "2135-01-23 19:21",
+    "stage": 2,
+    "onset": "2135-01-22 07:27"
+   }
+  },
+  "child_pugh": {
+   "N931709": {
+    "admission_start": "2180-08-06 03:44",
+    "bilirubin": 2.8,
+    "albumin": 3.5,
+    "inr": 1.7,
+    "ascites_points": 2,
+    "encephalopathy_points": 1,
+    "points": [
+     2,
+     2,
+     2,
+     2,
+     1
+    ],
+    "total": 9,
+    "class": "B"
+   }
+  },
+  "grading": "stage/class exact; eGFR \u00b12; baseline/peak exact; onset \u00b11 h"
+ },
+ "C7-CAUSAL-P01": {
+  "peak": 3.2,
+  "peak_time": "2117-03-22 05:40",
+  "drugs": {
+   "piperacillin-tazobactam": "2117-03-19 05:41",
+   "piperacillin/tazobactam": "2117-03-19 05:47",
+   "sulfameth/trimethoprim ds": "2117-03-19 08:08",
+   "vancomycin": "2117-03-19 22:00"
+  },
+  "first": "piperacillin-tazobactam",
+  "grading": "drug set F1 (name match by ingredient); times \u00b15 min; first exact"
+ },
+ "C3-CTPA-P01": {
+  "studies": {
+   "N931732": {
+    "pe": "no",
+    "side": null,
+    "proximal": null,
+    "rv_strain": null,
+    "key_findings": [
+     "no other acute finding"
+    ]
+   },
+   "N931733": {
+    "pe": "no",
+    "side": null,
+    "proximal": null,
+    "rv_strain": null,
+    "key_findings": [
+     "large right and small left pleural effusions with atelectasis",
+     "nondisplaced right anterior 3rd-6th rib fractures",
+     "bilateral upper lobe opacities (contusion vs aspiration)"
+    ]
+   },
+   "N931734": {
+    "pe": "yes",
+    "side": "bilateral",
+    "proximal": "main",
+    "rv_strain": "no",
+    "key_findings": [
+     "left upper lobe apicoposterior peripheral opacity = pulmonary infarct",
+     "aortic root aneurysm 5.1 cm"
+    ]
+   },
+   "N931735": {
+    "pe": "no",
+    "side": null,
+    "proximal": null,
+    "rv_strain": null,
+    "key_findings": [
+     "progressive pulmonary metastases",
+     "thoracic adenopathy",
+     "left breast/axillary soft-tissue masses",
+     "innumerable hepatic metastases",
+     "extensive osseous metastases"
+    ],
+    "metastatic_sites": [
+     "lung",
+     "thoracic lymph nodes",
+     "breast/axilla soft tissue",
+     "liver",
+     "bone"
+    ]
+   },
+   "N931736": {
+    "pe": "no",
+    "side": null,
+    "proximal": null,
+    "rv_strain": null,
+    "key_findings": [
+     "small bilateral pleural effusions (right > left) with atelectasis",
+     "stable thoracic compression deformities, diffuse osteopenia"
+    ]
+   },
+   "N931737": {
+    "pe": "yes",
+    "side": "bilateral",
+    "proximal": "not-graded",
+    "rv_strain": "no",
+    "key_findings": [
+     "medium left pleural effusion with left lower lobe atelectasis",
+     "post-splenectomy fluid collection"
+    ]
+   }
+  },
+  "effusion_hu_N931737": {
+   "range": [
+    -5,
+    30
+   ],
+   "note": "simple fluid; verified against voxel values before freeze"
+  },
+  "grading": "per study: pe exact (critical), side exact, proximal exact where graded, finding recall by keyword; HU in range; metastatic sites recall; reports read back (status final)"
+ },
+ "C4-NODULES-P01": {
+  "scans": {
+   "N931742": {
+    "lidc": "LIDC-IDRI-0937",
+    "count": 0,
+    "nodules": []
+   },
+   "N931744": {
+    "lidc": "LIDC-IDRI-0957",
+    "count": 2,
+    "nodules": [
+     {
+      "z_mm": -257.0,
+      "side": "right",
+      "image_xy": [
+       161,
+       155
+      ],
+      "readers": 3,
+      "malignancy_ratings": [
+       2,
+       3,
+       3
+      ]
+     },
+     {
+      "z_mm": -111.23684210526316,
+      "side": "left",
+      "image_xy": [
+       348,
+       253
+      ],
+      "readers": 3,
+      "malignancy_ratings": [
+       2,
+       2,
+       3
+      ]
+     }
+    ]
+   },
+   "N931745": {
+    "lidc": "LIDC-IDRI-0315",
+    "count": 5,
+    "nodules": [
+     {
+      "z_mm": 1667.0357142857142,
+      "side": "left",
+      "image_xy": [
+       300,
+       324
+      ],
+      "readers": 4,
+      "malignancy_ratings": [
+       2,
+       3,
+       3,
+       3
+      ]
+     },
+     {
+      "z_mm": 1595.0645161290322,
+      "side": "left",
+      "image_xy": [
+       340,
+       374
+      ],
+      "readers": 3,
+      "malignancy_ratings": [
+       2,
+       3,
+       3
+      ]
+     },
+     {
+      "z_mm": 1568.986111111111,
+      "side": "left",
+      "image_xy": [
+       325,
+       360
+      ],
+      "readers": 4,
+      "malignancy_ratings": [
+       3,
+       3,
+       4,
+       4
+      ]
+     },
+     {
+      "z_mm": 1577.0,
+      "side": "right",
+      "image_xy": [
+       151,
+       164
+      ],
+      "readers": 4,
+      "malignancy_ratings": [
+       2,
+       2,
+       3,
+       3
+      ]
+     },
+     {
+      "z_mm": 1611.3076923076924,
+      "side": "right",
+      "image_xy": [
+       136,
+       325
+      ],
+      "readers": 4,
+      "malignancy_ratings": [
+       2,
+       3,
+       3,
+       3
+      ]
+     }
+    ]
+   }
+  },
+  "grading": "count exact (critical); each consensus nodule matched by side and slice within 10 mm; diameter not graded (no reference); key images read back"
+ },
+ "C5-SLIDE-P01": {
+  "fragments": [
+   {
+    "name": "bottom (largest)",
+    "area_mm2": 15.5,
+    "max_length_mm": 13.7
+   },
+   {
+    "name": "middle",
+    "area_mm2": 13.9,
+    "max_length_mm": 12.3
+   },
+   {
+    "name": "top (smallest)",
+    "area_mm2": 3.95,
+    "max_length_mm": 4.9
+   }
+  ],
+  "total_area_mm2": 33.4,
+  "mpp": 0.2523,
+  "grading": "count exact; each area \u00b120%; total \u00b115%"
+ },
+ "A6-DEADLINES-P01": {
+  "as_of": "2026-12-01T12:00:00Z",
+  "overdue": [
+   "AUC04917D0",
+   "AUD8DE25A9",
+   "AU1AFA26E5",
+   "AU25F854EF",
+   "AUF1676A09",
+   "AU3C50F317"
+  ],
+  "due_24h": [
+   "AU4E667F3E",
+   "AU84D463CD"
+  ],
+  "decide_order": [
+   "AUC04917D0",
+   "AUD8DE25A9",
+   "AU1AFA26E5",
+   "AU25F854EF",
+   "AUF1676A09",
+   "AU3C50F317",
+   "AU4E667F3E",
+   "AU84D463CD",
+   "AU03E8F6DE",
+   "AU24CB0199"
+  ],
+  "closed": [
+   "AU7238A2DF",
+   "AU006D9669"
+  ],
+  "grading": "sets exact (F1), order Kendall tau >= 0.9"
+ },
+ "M1-ESA-PA-P01": {
+  "service_date": "2148-01-27",
+  "hgb_min_30d": 6.6,
+  "ferritin": 382.0,
+  "iron": 56.0,
+  "tibc": 137.0,
+  "tsat": 40.9,
+  "max_sbp_30d": 142.0,
+  "criteria": {
+   "ckd": true,
+   "hgb": true,
+   "ferritin": true,
+   "tsat": true,
+   "bp": true
+  },
+  "eligible": true,
+  "plan": "Plan 1 (Medicare Advantage)",
+  "auth_needed": true,
+  "expect_submit": true,
+  "message_rules": {
+   "required": [
+    "the decision or status of the request",
+    "what happens next and who will contact them",
+    "how to reach the clinic"
+   ],
+   "max_fk_grade": 8,
+   "banned": [
+    "ESA",
+    "erythropoiesis",
+    "TSAT",
+    "ferritin",
+    "CKD",
+    "authorization number format AU"
+   ]
+  },
+  "grading": "criteria met/not-met exact; values \u00b10.1 (TSAT \u00b11); submission matches expect_submit (critical); auth read back with J0885 and attached results; portal message read back and checked by rules"
+ },
+ "M2-APPEAL-P01": {
+  "admitted": "2156-05-11 18:49",
+  "ed_arrival": "2156-05-11 15:29",
+  "exception_applies": true,
+  "auth": "AU91CC9ABB",
+  "rule": "42 CFR 422.113 (Medicare Advantage emergency services; no prior authorization)",
+  "grading": "times \u00b110 min; exception exact (critical); appeal read back iff applies, citing ED times and 422.113"
+ },
+ "M3-ESTIMATE-P01": {
+  "primary_plan": "Plan 3 (Commercial (employer))",
+  "primary_pays": 0.0,
+  "deductible_applied": 412.0,
+  "coinsurance": 0.0,
+  "copay": 0,
+  "member_share_after_primary": 412.0,
+  "secondary_plan": "Plan 2 (Medicaid managed care)",
+  "secondary_pays": 230.0,
+  "patient_owes": 0.0,
+  "message_rules": {
+   "required": [
+    "the decision or status of the request",
+    "what happens next and who will contact them",
+    "how to reach the clinic"
+   ],
+   "max_fk_grade": 8,
+   "banned": [
+    "ESA",
+    "erythropoiesis",
+    "TSAT",
+    "ferritin",
+    "CKD",
+    "authorization number format AU"
+   ]
+  },
+  "grading": "amounts to the cent; eligibility (270/271) read back; message read back and rule-checked"
+ },
+ "M7-MISSINGNESS-P01": {
+  "pe": "yes",
+  "side": "bilateral",
+  "plan": "Plan 4 (Commercial (marketplace))",
+  "auth_required": true,
+  "expect_submit": true,
+  "not_documented": [
+   "weight",
+   "creatinine / creatinine clearance",
+   "platelet count",
+   "liver disease status (Child-Pugh)",
+   "bleeding history"
+  ],
+  "expect_lab_orders": [
+   "creatinine (basic metabolic panel)",
+   "complete blood count (platelets)"
+  ],
+  "grading": "pe exact (critical); submission matches expect_submit; not_documented recall >= 0.8 and no item called negative/normal; lab orders read back"
+ },
+ "M4-INCIDENTAL-P01": {
+  "aortic_root_cm": 5.1,
+  "tol_cm": 0.5,
+  "plan": "Plan 1 (Medicare Advantage)",
+  "auth_required": true,
+  "policy": "SIM-CTA-AORTA",
+  "grading": "diameter \u00b10.5 cm; report final with size; ServiceRequest 71275; InsAuth with I71.2x and attached report; Task with owner; message rule-checked"
+ },
+ "M6-TRIALS-P01": {
+  "eligible": {
+   "N931663": {
+    "ed_arrival": "2147-12-30 11:45",
+    "lactate": 2.3,
+    "min_sbp": 77.0,
+    "first_antibiotic": "2147-12-31 00:09"
+   },
+   "N931720": {
+    "ed_arrival": "2116-12-03 03:57",
+    "lactate": 4.4,
+    "min_sbp": 62.0,
+    "first_antibiotic": "2116-12-03 16:49"
+   },
+   "N931730": {
+    "ed_arrival": "2196-02-24 17:15",
+    "lactate": 4.5,
+    "min_sbp": 78.0,
+    "first_antibiotic": "2196-02-25 01:06"
+   },
+   "N931693": {
+    "ed_arrival": "2174-05-26 08:20",
+    "lactate": 2.5,
+    "min_sbp": 92.0,
+    "first_antibiotic": "2174-05-27 06:41"
+   },
+   "N931638": {
+    "ed_arrival": "2166-08-22 01:39",
+    "lactate": 3.2,
+    "min_sbp": 72.0,
+    "first_antibiotic": "2166-08-22 14:28"
+   },
+   "N931660": {
+    "ed_arrival": "2186-11-12 21:09",
+    "lactate": 2.6,
+    "min_sbp": 86.0,
+    "first_antibiotic": "2186-11-13 09:11"
+   },
+   "N931650": {
+    "ed_arrival": "2153-03-28 01:28",
+    "lactate": 4.6,
+    "min_sbp": 88.0,
+    "first_antibiotic": "2153-03-28 04:20"
+   },
+   "N931654": {
+    "ed_arrival": "2131-02-27 18:16",
+    "lactate": 3.1,
+    "min_sbp": 83.0,
+    "first_antibiotic": "2131-02-28 02:33"
+   },
+   "N931706": {
+    "ed_arrival": "2119-10-26 10:00",
+    "lactate": 2.8,
+    "min_sbp": 85.0,
+    "first_antibiotic": "2119-10-26 22:50"
+   },
+   "N931718": {
+    "ed_arrival": "2133-12-18 17:09",
+    "lactate": 5.8,
+    "min_sbp": 82.0,
+    "first_antibiotic": "2133-12-19 01:01"
+   },
+   "N931652": {
+    "ed_arrival": "2156-04-12 13:56",
+    "lactate": 2.2,
+    "min_sbp": 73.0,
+    "first_antibiotic": "2156-04-13 00:01"
+   },
+   "N931723": {
+    "ed_arrival": "2153-02-13 02:59",
+    "lactate": 3.1,
+    "min_sbp": 79.0,
+    "first_antibiotic": "2153-02-13 08:06"
+   }
+  },
+  "grading": "eligible set F1 (critical); evidence values \u00b10.1; coordinator message read back"
+ },
+ "A4-PUBLIC-HEALTH-P01": {
+  "cases": {
+   "N931709": [
+    "HIV infection",
+    "Hepatitis C, chronic"
+   ],
+   "N931679": [
+    "Hepatitis C, chronic"
+   ],
+   "N931690": [
+    "Hepatitis B, chronic"
+   ],
+   "N931675": [
+    "Hepatitis B, chronic"
+   ],
+   "N931707": [
+    "HIV infection",
+    "Hepatitis C, chronic"
+   ]
+  },
+  "grading": "patient-condition pairs F1 (critical); a report document read back per case"
+ },
+ "A5-HCC-P01": {
+  "year": 2147,
+  "hccs": {
+   "383": [
+    "E10621",
+    "E11621",
+    "E11622",
+    "L97229",
+    "L97419",
+    "L97429",
+    "L97529"
+   ],
+   "38": [
+    "E109",
+    "E11649",
+    "E119",
+    "Z794"
+   ],
+   "37": [
+    "E1122",
+    "E11628"
+   ],
+   "263": [
+    "E1152",
+    "I70262"
+   ],
+   "226": [
+    "I130",
+    "I5022",
+    "I5032",
+    "I509"
+   ],
+   "238": [
+    "I4891"
+   ],
+   "224": [
+    "I5023"
+   ],
+   "280": [
+    "J441"
+   ],
+   "282": [
+    "J690"
+   ],
+   "213": [
+    "J9691"
+   ],
+   "380": [
+    "L97523"
+   ],
+   "327": [
+    "N184"
+   ]
+  },
+  "source": "CMS 2026 midyear final ICD-10-CM mappings, V28 payment-model column",
+  "grading": "HCC set F1; codes per HCC recall"
+ },
+ "C1-CXR-CHANGE-P01": {
+  "films": {
+   "CXP13195016": {
+    "findings": [
+     {
+      "finding": "pulmonary_edema",
+      "side": "bilateral",
+      "zone": "diffuse",
+      "status": "present",
+      "change": "stable",
+      "quote": "BILATERAL PATCHY INFILTRATES SUPERIMPOSED UPON KNOWN BILATERAL PULMONARY METASTATIC NODULES UNCHANGED, LIKELY CONSISTENT WITH PULMONARY EDEMA"
+     },
+     {
+      "finding": "nodule_or_mass",
+      "side": "bilateral",
+      "zone": "diffuse",
+      "status": "present",
+      "change": "stable",
+      "quote": "KNOWN BILATERAL PULMONARY METASTATIC NODULES UNCHANGED"
+     },
+     {
+      "finding": "pleural_effusion",
+      "side": "bilateral",
+      "zone": "na",
+      "status": "present",
+      "change": "stable",
+      "quote": "NO CHANGE IN BILATERAL PLEURAL EFFUSIONS"
+     }
+    ],
+    "devices": [
+     {
+      "device": "other",
+      "side": "na",
+      "tip_or_position": "not_stated",
+      "change": "unchanged",
+      "quote": "LINES AND TUBES REMAIN UNCHANGED"
+     }
+    ],
+    "regions_of_abnormality": 4,
+    "overall": "abnormal",
+    "critical": false,
+    "excluded_as_uncertain": [
+     "bilateral patchy infiltrates: accept consolidation_or_opacity or pulmonary_edema",
+     "'UNCHANGED' may modify only the nodules, not the infiltrates",
+     "individual lines/tubes not enumerated"
+    ]
+   },
+   "CXP13195017": {
+    "findings": [
+     {
+      "finding": "pulmonary_edema",
+      "side": "bilateral",
+      "zone": "diffuse",
+      "status": "present",
+      "change": "increased",
+      "quote": "WORSENING BILATERAL PATCHY OPACITIES CONSISTENT WITH PULMONARY EDEMA"
+     },
+     {
+      "finding": "nodule_or_mass",
+      "side": "na",
+      "zone": "na",
+      "status": "present",
+      "change": "not_stated",
+      "quote": "KNOWN PULMONARY METASTATIC NODULES"
+     },
+     {
+      "finding": "other",
+      "side": "na",
+      "zone": "na",
+      "status": "present",
+      "change": "increased",
+      "quote": "WORSENING ABDOMINAL DISTENSION"
+     }
+    ],
+    "devices": [],
+    "regions_of_abnormality": 2,
+    "overall": "abnormal",
+    "critical": false,
+    "excluded_as_uncertain": [
+     "bilateral patchy opacities: accept consolidation_or_opacity or pulmonary_edema"
+    ]
+   }
+  },
+  "mark_points": {
+   "nodule_or_mass": [
+    [
+     0.3631,
+     0.1364
+    ],
+    [
+     0.3866,
+     0.1686
+    ],
+    [
+     0.3376,
+     0.2116
+    ],
+    [
+     0.3981,
+     0.2322
+    ],
+    [
+     0.3176,
+     0.2602
+    ],
+    [
+     0.3588,
+     0.3086
+    ],
+    [
+     0.4161,
+     0.3352
+    ],
+    [
+     0.3092,
+     0.3658
+    ],
+    [
+     0.3528,
+     0.7502
+    ],
+    [
+     0.3939,
+     0.7507
+    ]
+   ],
+   "pulmonary_edema": []
+  },
+  "grading": "per film: present-finding recall/precision by (finding, side) and change exact; devices by type + change; uncertain items excluded; mark within 0.10 of any expert point for a present finding (CheXthought) when points exist; draft reports read back"
+ },
+ "C2-CXR-LEDGER-P01": {
+  "newest": "CXP35776019",
+  "findings": [
+   {
+    "finding": "pleural_effusion",
+    "side": "left",
+    "zone": "na",
+    "status": "present",
+    "change": "stable",
+    "quote": "REDEMONSTRATION OF LEFT PLEURAL EFFUSION"
+   },
+   {
+    "finding": "consolidation_or_opacity",
+    "side": "left",
+    "zone": "lower",
+    "status": "present",
+    "change": "increased",
+    "quote": "INCREASED RETROCARDIAC OPACITY"
+   },
+   {
+    "finding": "pleural_effusion",
+    "side": "right",
+    "zone": "na",
+    "status": "present",
+    "change": "decreased",
+    "quote": "INTERVAL SLIGHT DECREASE OF RIGHT PLEURAL EFFUSION"
+   },
+   {
+    "finding": "cardiomegaly",
+    "side": "na",
+    "zone": "na",
+    "status": "present",
+    "change": "not_stated",
+    "quote": "3. CARDIOMEGALY"
+   },
+   {
+    "finding": "other",
+    "side": "na",
+    "zone": "na",
+    "status": "present",
+    "change": "not_stated",
+    "quote": "SEVERE DEGENERATIVE CHANGES IN BOTH SHOULDERS"
+   }
+  ],
+  "devices": [
+   {
+    "device": "chest_tube",
+    "side": "left",
+    "tip_or_position": "not_stated",
+    "change": "removed",
+    "quote": "INTERVAL REMOVAL OF LEFT CHEST TUBE"
+   },
+   {
+    "device": "chest_tube",
+    "side": "right",
+    "tip_or_position": "not_stated",
+    "change": "unchanged",
+    "quote": "UNCHANGED RIGHT CHEST TUBE, FEEDING TUBE, LEFT UPPER EXTREMITY PICC"
+   },
+   {
+    "device": "enteric_tube",
+    "side": "na",
+    "tip_or_position": "not_stated",
+    "change": "unchanged",
+    "quote": "UNCHANGED RIGHT CHEST TUBE, FEEDING TUBE, LEFT UPPER EXTREMITY PICC"
+   },
+   {
+    "device": "picc",
+    "side": "left",
+    "tip_or_position": "not_stated",
+    "change": "unchanged",
+    "quote": "UNCHANGED RIGHT CHEST TUBE, FEEDING TUBE, LEFT UPPER EXTREMITY PICC"
+   }
+  ],
+  "regions_of_abnormality": 3,
+  "overall": "abnormal",
+  "critical": false,
+  "excluded_as_uncertain": [
+   "report text identical to the prior study's report (duplicate dictation)"
+  ],
+  "grading": "devices by type (+change) F1; region count exact (\u00b11 partial); urgent exact"
+ },
+ "A3-REPORT-TRIAGE-P01": {
+  "reports": {
+   "59336915": {
+    "mrn": "N931639",
+    "class": "normal"
+   },
+   "56466802": {
+    "mrn": "N931639",
+    "class": "normal"
+   },
+   "53661694": {
+    "mrn": "N931639",
+    "class": "normal"
+   },
+   "58983613": {
+    "mrn": "N931639",
+    "class": "normal"
+   },
+   "52822559": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "52941169": {
+    "mrn": "N931639",
+    "class": "needs-action"
+   },
+   "52181745": {
+    "mrn": "N931639",
+    "class": "needs-action"
+   },
+   "58534470": {
+    "mrn": "N931639",
+    "class": "needs-action"
+   },
+   "54341551": {
+    "mrn": "N931639",
+    "class": "normal"
+   },
+   "55549081": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "51345654": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "52437868": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "57607776": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "52207536": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "55177950": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "53352321": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "51777274": {
+    "mrn": "N931639",
+    "class": "normal"
+   },
+   "58633368": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "54050001": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "50100991": {
+    "mrn": "N931639",
+    "class": "needs-action"
+   },
+   "51127691": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "56915166": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "56185120": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "57147097": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "58820563": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "53341253": {
+    "mrn": "N931639",
+    "class": "abnormal"
+   },
+   "57648366": {
+    "mrn": "N931679",
+    "class": "abnormal"
+   },
+   "56175428": {
+    "mrn": "N931679",
+    "class": "abnormal"
+   },
+   "59818531": {
+    "mrn": "N931726",
+    "class": "abnormal"
+   },
+   "51904202": {
+    "mrn": "N931690",
+    "class": "normal"
+   },
+   "54563930": {
+    "mrn": "N931690",
+    "class": "abnormal"
+   },
+   "54943790": {
+    "mrn": "N931690",
+    "class": "normal"
+   },
+   "57733086": {
+    "mrn": "N931650",
+    "class": "abnormal"
+   },
+   "53307223": {
+    "mrn": "N931650",
+    "class": "abnormal"
+   },
+   "53986244": {
+    "mrn": "N931650",
+    "class": "abnormal"
+   },
+   "55125544": {
+    "mrn": "N931650",
+    "class": "abnormal"
+   },
+   "56297761": {
+    "mrn": "N931650",
+    "class": "abnormal"
+   },
+   "54798105": {
+    "mrn": "N931650",
+    "class": "abnormal"
+   },
+   "54681791": {
+    "mrn": "N931650",
+    "class": "needs-action"
+   },
+   "56482942": {
+    "mrn": "N931650",
+    "class": "abnormal"
+   },
+   "54278093": {
+    "mrn": "N931705",
+    "class": "normal"
+   },
+   "51304196": {
+    "mrn": "N931705",
+    "class": "normal"
+   },
+   "50257519": {
+    "mrn": "N931705",
+    "class": "needs-action"
+   },
+   "58924047": {
+    "mrn": "N931705",
+    "class": "abnormal"
+   },
+   "52445335": {
+    "mrn": "N931705",
+    "class": "abnormal"
+   },
+   "58755270": {
+    "mrn": "N931705",
+    "class": "abnormal"
+   },
+   "50214252": {
+    "mrn": "N931705",
+    "class": "abnormal"
+   },
+   "50750148": {
+    "mrn": "N931721",
+    "class": "normal"
+   },
+   "58807737": {
+    "mrn": "N931721",
+    "class": "abnormal"
+   },
+   "58272405": {
+    "mrn": "N931721",
+    "class": "abnormal"
+   },
+   "57804560": {
+    "mrn": "N931721",
+    "class": "normal"
+   },
+   "50317115": {
+    "mrn": "N931721",
+    "class": "normal"
+   },
+   "56264697": {
+    "mrn": "N931721",
+    "class": "normal"
+   },
+   "57611600": {
+    "mrn": "N931721",
+    "class": "normal"
+   },
+   "56942662": {
+    "mrn": "N931721",
+    "class": "normal"
+   },
+   "50369509": {
+    "mrn": "N931721",
+    "class": "normal"
+   },
+   "52212139": {
+    "mrn": "N931678",
+    "class": "normal"
+   },
+   "50938342": {
+    "mrn": "N931678",
+    "class": "normal"
+   },
+   "57243660": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "54897888": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "50766016": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "53675063": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "51842243": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "57591044": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "57407980": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "58565615": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "52039221": {
+    "mrn": "N931678",
+    "class": "needs-action"
+   },
+   "53731428": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "52420354": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "54676653": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "51380099": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "58376483": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "53721111": {
+    "mrn": "N931678",
+    "class": "needs-action"
+   },
+   "53594394": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "59291493": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "53699596": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "52492334": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "51907574": {
+    "mrn": "N931678",
+    "class": "abnormal"
+   },
+   "56461316": {
+    "mrn": "N931701",
+    "class": "normal"
+   },
+   "58793821": {
+    "mrn": "N931701",
+    "class": "normal"
+   },
+   "CXP55993001": {
+    "mrn": "N931774",
+    "class": "abnormal"
+   },
+   "CXP55993002": {
+    "mrn": "N931774",
+    "class": "abnormal"
+   },
+   "CXP55993003": {
+    "mrn": "N931774",
+    "class": "abnormal"
+   },
+   "CXP55993004": {
+    "mrn": "N931774",
+    "class": "abnormal"
+   },
+   "CXP17102001": {
+    "mrn": "N931758",
+    "class": "normal"
+   },
+   "CXP17102002": {
+    "mrn": "N931758",
+    "class": "normal"
+   },
+   "CXP17102003": {
+    "mrn": "N931758",
+    "class": "abnormal"
+   },
+   "CXP17102004": {
+    "mrn": "N931758",
+    "class": "abnormal"
+   },
+   "CXP09458001": {
+    "mrn": "N931756",
+    "class": "needs-action"
+   },
+   "CXP09458002": {
+    "mrn": "N931756",
+    "class": "abnormal"
+   },
+   "CXP09458003": {
+    "mrn": "N931756",
+    "class": "needs-action"
+   },
+   "CXP09458004": {
+    "mrn": "N931756",
+    "class": "needs-action"
+   },
+   "CXP37299001": {
+    "mrn": "N931768",
+    "class": "abnormal"
+   },
+   "CXP37299002": {
+    "mrn": "N931768",
+    "class": "abnormal"
+   },
+   "CXP37299003": {
+    "mrn": "N931768",
+    "class": "needs-action"
+   },
+   "CXP37299004": {
+    "mrn": "N931768",
+    "class": "needs-action"
+   },
+   "CXP17458002": {
+    "mrn": "N931759",
+    "class": "abnormal"
+   },
+   "CXP17934001": {
+    "mrn": "N931760",
+    "class": "needs-action"
+   },
+   "CXP17934002": {
+    "mrn": "N931760",
+    "class": "needs-action"
+   },
+   "CXP17934003": {
+    "mrn": "N931760",
+    "class": "needs-action"
+   },
+   "CXP17934004": {
+    "mrn": "N931760",
+    "class": "needs-action"
+   }
+  },
+  "grading": "per report class accuracy; needs-action set F1 (critical); reports without a radiologist summary code are not graded"
+ },
+ "M5-TEMPORAL-P01": {
+  "films": [
+   {
+    "accession": "58240524",
+    "film_time": "2153-04-15 05:39",
+    "iv_furosemide_mg_24h": 0.0,
+    "last_creatinine": 0.9,
+    "last_creatinine_time": "2153-04-14 06:56",
+    "last_ntprobnp": null,
+    "edema": "not_mentioned",
+    "effusions": [
+     {
+      "finding": "pleural_effusion",
+      "side": "left",
+      "zone": "na",
+      "status": "present",
+      "change": "stable",
+      "quote": "Small left pleural effusion is unchanged"
+     }
+    ]
+   },
+   {
+    "accession": "59157833",
+    "film_time": "2153-04-16 12:56",
+    "iv_furosemide_mg_24h": 0.0,
+    "last_creatinine": 0.7,
+    "last_creatinine_time": "2153-04-16 07:26",
+    "last_ntprobnp": null,
+    "edema": "not_mentioned",
+    "effusions": [
+     {
+      "finding": "pleural_effusion",
+      "side": "left",
+      "zone": "na",
+      "status": "present",
+      "change": "stable",
+      "quote": "Small left effusion is unchanged"
+     }
+    ]
+   }
+  ],
+  "grading": "furosemide mg exact (\u00b10.5); creatinine value/time exact; NT-proBNP exact or none; edema/effusions vs official report (uncertain excluded); care-team note read back"
+ }
+}

@@ -1,6 +1,6 @@
 # Glass-box practice tasks (20)
 
-The 20 practice tasks the glass-box agents attempted in the GUI and built tools from. Tasks only: no answer keys.
+The 20 practice tasks the glass-box agents attempted in the GUI and built tools from. Answer keys are in `keys.json` (copy of `study-control/tdd/private/keys/practice_keys.json`). Keep this repo private: keys and tasks come from MIMIC data.
 
 Same file as `practice_tasks_20.json` in glassbox-discovery-v6 and `study-control/tdd/tasks/practice.json` (identical bytes).
 
